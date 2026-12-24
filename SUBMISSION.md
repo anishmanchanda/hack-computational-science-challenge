@@ -1,6 +1,6 @@
 # Submission: Computational Science Challenge 2026
 
-Solo entry by [[NAME]]. Team name: Close This Road.
+Solo entry by Anish Manchanda. Team name: Close This Road.
 
 ## Project Title
 
@@ -20,12 +20,12 @@ Close This Road: testing when closing a road makes traffic faster
 
 ## Source Code
 
-[[REPO]]
+https://github.com/anishmanchanda/hack-computational-science-challenge
 
 ## Demonstration
 
-- Video: [[VIDEO]]
-- Working interactive demo: [[DEMO]]
+- Video: https://github.com/anishmanchanda/hack-computational-science-challenge/blob/main/media/demo.mp4
+- Working interactive demo: https://github.com/anishmanchanda/hack-computational-science-challenge (runs locally with ./run.sh; no hosted version)
 - Screenshots: `demo/helsinki.png` and `demo/observed.png` in the repository
 
 ## Technologies Used
