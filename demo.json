@@ -1,0 +1,58 @@
+{
+  "steps": [
+    {
+      "say": "Four thousand drivers can take a free shortcut. With it open, every trip takes eighty minutes. What happens if we close it?",
+      "do": "goto",
+      "selector": "",
+      "text": "/"
+    },
+    {
+      "say": "Close the shortcut and traffic splits evenly. The average trip falls to sixty-five minutes. This is Braess's paradox, published in 1968.",
+      "do": "click",
+      "selector": "g.road[data-link=\"3\"]",
+      "text": ""
+    },
+    {
+      "say": "Next, a simplified Helsinki map with simulated trips. Closing one direction of Fabianinkatu saves about ninety trip-minutes in an hour.",
+      "do": "click",
+      "selector": ".discovery button",
+      "text": ""
+    },
+    {
+      "say": "The gain is small, 0.22 percent, and 2,077 trips get slower. Close both directions instead and the average rises.",
+      "do": "click",
+      "selector": ".contrast button:nth-child(2)",
+      "text": ""
+    },
+    {
+      "say": "The roadworks page keeps one Manhattan segment fixed and compares every start time, using simulated demand hour by hour.",
+      "do": "click",
+      "selector": "nav a[href=\"#/planner\"]",
+      "text": ""
+    },
+    {
+      "say": "On observed counts from westbound I-94, the window chosen from 2017 was quieter than the busiest one on 186 of 188 weekdays in 2018.",
+      "do": "click",
+      "selector": ".jobs button:nth-child(2)",
+      "text": ""
+    },
+    {
+      "say": "A separate checker measures what any driver could still save by switching route. Solvers in Python and TypeScript are compared.",
+      "do": "click",
+      "selector": "nav a[href=\"#/checks\"]",
+      "text": ""
+    },
+    {
+      "say": "Now the browser solves all 114 Sioux Falls closures again and compares them with the saved Python results.",
+      "do": "click",
+      "selector": ".prose > button",
+      "text": ""
+    },
+    {
+      "say": "None of those closures helps. These are benchmark models, not advice about closing a street today.",
+      "do": "wait",
+      "selector": "[data-testid=\"live\"].ok",
+      "text": ""
+    }
+  ]
+}

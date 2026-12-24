@@ -1,5 +1,51 @@
 # Close This Road
 
+Can closing a road make traffic faster? Close This Road starts with the textbook case where it does, then searches for the same effect on other road networks.
+
+1. **The paradox.** 4,000 drivers have a free shortcut and each trip takes 80 minutes. Close the shortcut and each trip takes 65 minutes. This is Braess's paradox (1968).
+2. **The search.** The program closes roads one at a time, lets traffic settle again, and compares average trip time.
+3. **The real-map result.** On a simplified Helsinki map with simulated trips, one one-way closure helps, by a small amount.
+
+By [[NAME]], a solo entry to the Computational Science Challenge 2026. [Demo video](media/demo.mp4) · [Live demo]([[DEMO]]) · [Source]([[REPO]]) · [Slides](deck.html)
+
+![One direction closed on the Helsinki map, with the impact on simulated trips](demo/helsinki.png)
+
+## Run it
+
+Needs Node.js 22.18+ for the app, and Python 3.12+ for the tests and search. Everything installs inside this folder.
+
+```sh
+./run.sh          # app on http://localhost:8000, or PORT=12540 ./run.sh
+./test.sh         # installs what is missing and runs the tests
+./reproduce.sh    # recomputes the saved results, takes several minutes
+```
+
+The first run installs packages; after that `./run.sh` works offline. A single-file copy of the app is in [demo/index.html](demo/index.html): download it and open it in a browser. The browser tests use an installed Chrome or a Playwright Chromium in `.cache/browsers`. If neither starts, `./test.sh` says they were skipped.
+
+Things to try:
+
+1. On **Textbook**, close A → B. Drag demand down to 0.5× to reverse the effect.
+2. Choose **Try Fabianinkatu**, then compare one direction with **Both directions**.
+3. On **NYC**, click a street and choose **Plan work on this whole segment**.
+4. In **Roadworks**, select **I-94 · Observed counts**.
+5. On **Checks**, solve the Sioux Falls closures again in the browser.
+
+## How it works
+
+Each road has a travel time that rises with traffic: `t(v) = t0 · (1 + B · (v / capacity)^p)`.
+
+Traffic settles at **user equilibrium** (Wardrop, 1952): every route in use between two places takes equal time and no unused route is quicker. It is the minimum of the Beckmann function, the sum over roads of `∫ t(x) dx` from 0 to `v`.
+
+- The Python solver adds shortest routes and takes bounded Newton steps across routes. The browser solver, in TypeScript, uses gradient projection one trip pair at a time.
+- Separate checkers rebuild flows and find shortest times again, with Floyd–Warshall in Python and Bellman–Ford in the browser. The saved searches reject a remaining route saving above 0.00001 time units.
+- A closure counts as a gain only if every trip still has a route and the average falls by more than 0.01%.
+- Each direction and each two-way segment is tested. Sioux Falls pairs combine two directions or two whole roads.
+- The lower bound on average time uses marginal costs `t + v · t′`.
+
+The Roadworks page compares start times for one job, solving each hour on its own. The I-94 view ranks start times by observed vehicle counts and does not use the equilibrium model.
+
+## Measured results
+
 <!-- figures:start -->
 **Close one direction of Fabianinkatu and the model saves 90.3 trip-minutes in an hour.** Close both and average time rises 0.92%.
 
@@ -10,57 +56,23 @@ That one-way closure (9 → 11) was the only gain among 364 baseline tests on a 
 - **Observed I-94 counts.** The quietest and busiest three-hour daytime windows in 182 sampled 2017 weekdays started at 10:00 and 15:00. In 2018 the first saw 21.9% fewer vehicles on average and was quieter on 186 of 188 held-out weekdays.
 <!-- figures:end -->
 
-[Open the single-file demo](demo/index.html) · [Two-minute captioned walkthrough](demo/walkthrough.mp4) · [Timed narration script](demo/narration.md)
+| Result | Reproduce with |
+|---|---|
+| Textbook: 80 min open, 65 min with the shortcut closed | `./reproduce.sh`, saved in `results/braess.json` |
+| Closure searches on Helsinki, NYC and Sioux Falls, and the figures above | `./reproduce.sh`, saved in `results/` |
+| README figures match the saved results | `python3 scripts/readme_figures.py --check` |
+| Sioux Falls Beckmann objective 42.31335287107 (units of 100,000), against a published 42.3133528710744 | `./reproduce.sh`, `base.objective` in `results/siouxfalls.json` |
+| Generated towns: 16 of 288 connected towns had a helpful closure (49 of 21,027 closures) | `./reproduce.sh`, `results/towns.json` |
+| Sensitivity trials: a gain in 23 of 285 connected cases at congestion power 4, 5 at power 2 | `./reproduce.sh`, `results/sensitivity.json` |
 
-Download the HTML file and open it in a browser, or launch the local site below. The app contains its own fonts, solvers and results. The silent video uses captioned stills of the running app rendered with jsdom and WeasyPrint. It has no voice track.
-
-![One direction closed on the Helsinki map, with the impact on simulated trips](demo/helsinki.png)
-
-## Run it
-
-Needs Node.js 22.18+ (demo) and Python 3.12+ (tests and search). Everything installs inside this folder.
-
-```sh
-./run.sh          # demo on http://localhost:8000, or PORT=12540 ./run.sh
-./test.sh         # installs what is missing and runs every test
-./reproduce.sh    # recomputes every saved result, takes several minutes
-```
-
-After the first install, `./run.sh` works offline. Tests use installed Chrome or a Playwright Chromium already in `.cache/browsers`. If neither launches, the script reports that Playwright was skipped and still runs the production build, jsdom interaction tests, type checks, numerical tests and README verification. No browser download from an external CDN is attempted.
-
-The reproduction script starts from checked-in inputs, fits demand, runs both searches, compares solvers and regenerates the findings above. Roadworks computes costs from these results in `web/src/schedule.ts` and observed volumes from the checked-in daily readings in `web/src/counts.ts`. To refresh the single-file app after a build, run `node web/scripts/offline.mjs`. Optional `scripts/record.sh` rebuilds the demo, stills and video with WeasyPrint (including WOFF2 support), Poppler and FFmpeg installed. Set `MEDIA_PYTHON` to the Python executable with WeasyPrint.
-
-## Try this
-
-1. Choose **Try Fabianinkatu**. Compare one direction with **Both directions**. At 1.2× demand the one-way gain also disappears.
-2. Choose **Textbook**. Close A → B to bring every trip from 80 to 65 minutes. Drag demand down to 0.5× to reverse the effect.
-3. On **NYC**, click a street and choose **Plan work on this whole segment**. Change the shift or duration, then inspect a selected hour on the map.
-4. In **Roadworks**, select **I-94 · Observed counts**. Compare weekday and weekend jobs. Download the earlier and later counts for each start.
-5. **Findings** links to the full experiments and roads to protect. **Checks** reruns the Sioux Falls search against the Python results.
-
-## A concrete use for traffic counts
-
-A crew considering a three-hour lane inspection between 07:00 and 19:00 on westbound I-94 could screen starts by the number of vehicles passing the site. We used hourly observations from Minnesota station 301 between Minneapolis and St. Paul. We ranked starts using only 2017 data and compared the same two windows on each eligible day in 2018. The inspection is hypothetical. The counts show traffic exposure, without establishing delays avoided or safety benefits.
-
-![I-94 weekday counts and held-out comparison](demo/observed.png)
+**How fragile is the Helsinki gain?** In the saved demand sweep (0.1× to 2× in 0.1× steps), closing that direction helps at 0.9× and 1.0×, and very slightly (0.03% or less) at 1.7× to 2.0×. It does not help at 0.1× to 0.8× or at 1.1× to 1.6×. Other zone placements and road capacities have not been tested on this map.
 
 ## Obstacles and lessons
 
-**Light traffic hid the question.** The original NYC scenario used three hourly trips per ordered pair. Average trips took only about 3% longer than empty-road shortest paths. We chose a busy-hour target of 35% extra travel time, where rerouting has room to matter without assuming a network-wide doubling. This is a scenario choice, with no claim of local calibration to measurements. We bisect on the uniform integer demand per pair and compare the adjacent counts. NYC reached 34.6% and Helsinki 35.5%. Neither result predicts current street conditions.
-
-**Map details can reverse a conclusion.** The NYC extract is small and omits outside detours. We added a larger Helsinki extract with 138 junctions versus 39 in NYC. A preliminary search included destination-only roads. We excluded those roads and added residential streets to represent local detours. We reran the search before reporting the Fabianinkatu result. Its small effect survives the independent numerical check. We haven't tested whether it survives different zone placement or measured flows.
-
-**A repair is tied to a place.** The original scheduler could suggest a different block. It now compares only starts on the requested segment. If any trips lose access, the scheduler refuses to rank that job. Otherwise it minimizes the sum of hourly trips times the difference between closed and open mean travel time. Each hour settles independently. There is no queue carryover. The simulated profiles can give ties, so the planner shows equal alternatives. The I-94 example answers a different question using counts alone.
-
-**A pattern is not an explanation.** In [generated sensitivity trials](results/sensitivity.json), 23 of 285 connected cases had a gain at congestion power 4, compared with 5 at power 2. Rings with spokes had the highest share at both powers. Two hypotheses are greater relief at overloaded links and more candidate closures in ring layouts. We did not measure bottleneck relief or control the number of candidates. Repeated seeds also limit generalization. Findings shows the matched comparisons.
-
-## How it works
-
-Each road has a travel time that rises with traffic: `t(v) = t0 · (1 + B · (v / capacity)^p)`.
-
-Traffic settles at **user equilibrium** (Wardrop, 1952): every route in use between two places takes equal time and no unused route is quicker. It is the minimum of the Beckmann function, the sum over roads of `∫ t(x) dx` from 0 to `v`. We compare the resulting travel times because the route flow split need not be unique.
-
-Python adds shortest routes and takes bounded Newton steps across routes. TypeScript uses gradient projection one trip pair at a time. Separate checkers rebuild flows and find shortest times using Floyd–Warshall in Python and Bellman–Ford in the browser. The saved searches reject a maximum remaining route saving above 0.00001 time units. A closure must preserve all trips and cut the mean by more than 0.01% to count as a gain. We test each direction and each two-way segment. Sioux Falls pairs combine two directions or two whole roads, without mixing kinds. The lower bound on average time uses marginal costs `t + v · t′`.
+- **Light traffic hid the question.** The first NYC scenario had average trips only about 3% longer than on empty roads. We set a busy-hour target of 35% extra travel time and fitted a uniform trip count per pair (NYC reached 34.6%, Helsinki 35.5%). This is a scenario choice, not a calibration to measurements.
+- **Map details can reverse a conclusion.** The NYC extract is small and omits outside detours, so we added a Helsinki extract with 138 junctions against NYC's 39. A preliminary search included destination-only roads. We excluded them, added residential streets and reran the search before reporting a result.
+- **A repair is tied to a place.** The first scheduler could suggest a different block. It now compares start times on the requested segment only, and refuses to rank a job that cuts trips off.
+- **A pattern is not an explanation.** Ring layouts showed gains most often in the sensitivity trials. We did not measure why, and repeated seeds limit how far it generalizes.
 
 ## Data
 
@@ -76,23 +88,36 @@ The published Sioux Falls objective was typed in from the AI assistant's knowled
 
 ## Limits
 
-- This is a simplified benchmark model, not advice about today's streets.
-- The simulated number of trips is fixed within each hour. In reality people change when, how and whether they travel.
-- Traffic is steady within an hour. We omit queue spillback, signals and crashes.
-- Pairs of closures were searched only at published traffic. Three or more were not searched.
+- This is a simplified benchmark model, not advice about today's streets. Results are not current traffic measurements or a city trial.
+- The Helsinki gain is small (0.22%) and depends on the demand level, as described above.
+- Trips on the city maps are uniform per pair and capacities are assumed by road class. No local counts or published origin-destination data were used.
+- The I-94 counts show how many vehicles would pass the work site. They do not show delay or safety effects, and the inspection is hypothetical.
+- The number of trips is fixed within each hour. There is no queue spillback, signals or crashes.
+- Pairs of closures were searched only on the textbook network, Sioux Falls and the one generated town in the app, at their normal traffic. Three or more were not searched.
 - The share of generated towns with a helpful closure describes our generator, not real cities.
 - Our copy of the Sioux Falls data does not name its time unit, so the app says "units".
 
+## What was reused
+
+No earlier code was used; the project was started new for this hackathon. Later work during the hackathon continued the same project (see [REUSED.md](REUSED.md)). Braess's paradox, user equilibrium and the solving methods are published work; the project does not claim to have discovered them. Datasets and their terms are under [Data](#data).
+
+Open-source libraries and tools:
+
+| Used for | Library (licence) |
+|---|---|
+| App | [React and React DOM](https://react.dev) (MIT), [Overpass via Fontsource](https://fontsource.org/fonts/overpass) (SIL OFL 1.1) |
+| Build | [Vite](https://vite.dev) and [its React plugin](https://github.com/vitejs/vite-plugin-react) (MIT), [TypeScript](https://www.typescriptlang.org) (Apache 2.0), [DefinitelyTyped types](https://github.com/DefinitelyTyped/DefinitelyTyped) (MIT) |
+| Tests | [Vitest](https://vitest.dev) (MIT), [Playwright](https://playwright.dev) (Apache 2.0), [jsdom](https://github.com/jsdom/jsdom) (MIT), [Testing Library](https://testing-library.com) (MIT), [pytest](https://pytest.org) (MIT) |
+| Solver | [NumPy](https://numpy.org) (BSD-3-Clause) |
+| Data extraction | [osmium](https://pypi.org/project/osmium/) (BSD-2-Clause), [h5py](https://www.h5py.org) (BSD-3-Clause), [AequilibraE](https://www.aequilibrae.com) (MIT with a credit clause), [momepy](https://pypi.org/project/momepy/1.0.0/) (BSD-3-Clause), [Pyrosm](https://pypi.org/project/pyrosm/0.29.1/) (MIT), [Greykite](https://pypi.org/project/greykite/1.1.0/) (BSD-2-Clause), [OSMnx](https://osmnx.readthedocs.io/) (MIT, created the source street graph) |
+| Earlier optional media in `demo/` | [WeasyPrint](https://weasyprint.org/) (BSD-3-Clause), [Poppler](https://poppler.freedesktop.org/) (GPL), [FFmpeg](https://ffmpeg.org/) (LGPL/GPL) |
+
+The full JavaScript dependency tree is in `web/package-lock.json`.
+
+## AI use
+
+This project was built with Claude agents and OpenAI Codex, directed by the entrant. Software agents wrote most of the code, tests, documentation and demo material. Claude wrote most of the initial version. OpenAI Codex added the NYC and Helsinki analyses, experiments, scheduling and count comparison. Claude agents prepared the submission files. The demo video's narration is a synthetic voice (Kokoro or macOS text to speech). No AI model runs in the app.
+
 ## Publish
 
-`.github/workflows/pages.yml` builds the static site and deploys it to GitHub Pages on a push to `main`. In the repository settings, set Pages to use GitHub Actions. No public URL is available in this local build.
-
-## Credits and AI use
-
-[React](https://react.dev), [Vite](https://vite.dev), [Vitest](https://vitest.dev), [Fontsource](https://fontsource.org), [NumPy](https://numpy.org) (BSD), [pytest](https://pytest.org) (MIT), [TypeScript](https://www.typescriptlang.org) and [Playwright](https://playwright.dev) (Apache 2.0). [jsdom](https://github.com/jsdom/jsdom) and [Testing Library](https://testing-library.com) run the browser-free interface tests. React, Vite, Vitest, jsdom and Testing Library are MIT. The Overpass typeface is under the SIL Open Font License.
-
-Braess's paradox, user equilibrium and these solving methods are published work. We do not claim them.
-
-[WeasyPrint](https://weasyprint.org/) (BSD-3-Clause), [Poppler](https://poppler.freedesktop.org/) (GPL) and [FFmpeg](https://ffmpeg.org/) (LGPL/GPL with libx264) produced the optional media. [OSMnx](https://osmnx.readthedocs.io/) (MIT) created the source street graph.
-
-Claude wrote most of the initial code, tests and documentation. OpenAI Codex continued that project for this fix round, adding the NYC and Helsinki analyses, experiments, scheduling, count comparison, tests, demo material and documentation. No AI model runs in the app. See [REUSED.md](REUSED.md).
+`.github/workflows/pages.yml` builds the static site and deploys it to GitHub Pages on a push to `main`, with Pages set to use GitHub Actions.
