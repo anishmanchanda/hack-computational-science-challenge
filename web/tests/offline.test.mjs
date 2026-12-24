@@ -16,9 +16,9 @@ it('ships a working single-file demo with the matching script policy', async () 
     window.eval(script)
     await vi.waitFor(() => expect(doc.querySelector('[data-testid=avg]')?.textContent).toBe('80.0 min'))
     doc.querySelector('a[href="#/planner"]').click()
-    await vi.waitFor(() => expect(doc.querySelector('.recommend')?.textContent).toContain('53.9 extra trip-minutes'))
+    await vi.waitFor(() => expect(doc.querySelector('.recommend')?.textContent).toContain('22,516.8 extra trip-minutes'))
     doc.querySelector('.profile button').click()
-    await vi.waitFor(() => expect(doc.querySelector('.closedlist')?.textContent).toContain('West 92nd Street'))
+    await vi.waitFor(() => expect(doc.querySelector('.closedlist')?.textContent).toContain('West 91st Street'))
   } finally {
     window.close()
   }

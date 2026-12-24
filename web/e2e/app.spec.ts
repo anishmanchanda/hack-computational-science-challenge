@@ -108,3 +108,14 @@ test('roadworks picks a window and carries demand into the NYC map', async ({ pa
   await expect(page.locator('.closedlist')).toContainText('West 91st Street 35 → 21')
   await expect(page.locator('.sign')).toContainText('0.80× traffic')
 })
+
+test('Helsinki direction matters, and the sensor comparison uses later weekdays', async ({page}) => {
+  await page.goto('/')
+  await page.getByRole('button',{name:/Try Fabianinkatu/}).click()
+  await expect(page.getByTestId('verdict')).toContainText('0.22% faster')
+  await page.getByRole('button',{name:'Both directions'}).click()
+  await expect(page.getByTestId('verdict')).toContainText('0.92% slower')
+  await page.getByRole('link',{name:'Roadworks'}).click()
+  await page.getByRole('button',{name:/I-94/}).click()
+  await expect(page.getByTestId('holdout')).toContainText('186 of 188')
+})

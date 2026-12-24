@@ -5,7 +5,7 @@ import { change, options, settle } from './study.ts'
 
 const PUBLISHED = 42.3133528710744
 const sci = (x: number) => (x === 0 ? '0' : x.toExponential(1))
-const IDS: NetId[] = ['braess', 'town', 'siouxfalls', 'nyc']
+const IDS: NetId[] = ['braess', 'town', 'siouxfalls', 'nyc', 'helsinki']
 
 export function Checks() {
   const sf = results.siouxfalls, z = sf.base.objective / 1e5

@@ -43,7 +43,8 @@ export function RoadMap({ raw, rep, closed, focus, onFocus, onToggle }: Props) {
     const s = Math.min((W - 2 * PAD) / dx, (H - 2 * PAD) / dy)
     const ox = (W - s * dx) / 2, height = s * dy + 2 * PAD
     const at = raw.nodes.map((_, i) => [ox + s * (xs[i] - x0), height - PAD - s * (ys[i] - y0)])
-    if (raw.nodes.length <= 60) spread(at, height)
+    if (raw.id === 'helsinki') spread(at, height, 28)
+    else if (raw.nodes.length <= 60) spread(at, height)
     return { pos: new Map(raw.nodes.map((n, i) => [n.id, at[i]])), height }
   }, [raw])
   const top = Math.max(...rep.v, 1e-9)
@@ -86,6 +87,8 @@ export function RoadMap({ raw, rep, closed, focus, onFocus, onToggle }: Props) {
           </g>
         )
       })}
+      {big && lines.filter(l=>l.shut).map(l => <circle key={l.i} cx={(l.ax+l.bx)/2} cy={(l.ay+l.by)/2} r={17}
+        stroke="#b3261e" strokeWidth={3} fill="none" pointerEvents="none"/>)}
       {raw.nodes.map(n => {
         const [x, y] = pos.get(n.id)!
         return <g key={n.id} className="place" transform={`translate(${x} ${y})`}><circle r={r} />{!big && <text dy="0.36em" fontSize={n.label ? 15 : 13}>{label(raw, n.id)}</text>}</g>

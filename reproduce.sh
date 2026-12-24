@@ -6,6 +6,7 @@ source scripts/runtime.sh
 ./scripts/setup.sh
 export PYTHONPATH=solver
 project_python -m ctr.search
+project_python -m ctr.calibrate
 project_python -m ctr.experiments
 node web/scripts/compare.ts
 project_python scripts/readme_figures.py

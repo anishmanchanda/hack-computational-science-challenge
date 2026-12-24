@@ -66,4 +66,4 @@ if __name__ == "__main__":
         blob = urlopen(next(u["url"] for u in meta["urls"] if u["filename"] == WHEEL)).read()
     result = extract(blob)
     (ROOT / "data/nyc.json").write_text(json.dumps(result, indent=1, ensure_ascii=False) + "\n")
-    print(result["source"], len(result["nodes"]), len(result["links"]), len(result["demand"]))
+    print("Run python -m ctr.calibrate before the search.", result["source"], len(result["nodes"]), len(result["links"]), len(result["demand"]))

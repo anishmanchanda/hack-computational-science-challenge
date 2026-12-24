@@ -15,6 +15,7 @@ export function App() {
   const [page, setPage] = useState<Page>(read)
   const [raw, setRaw] = useState<RawNetwork>(networks.braess)
   const [initialLevel, setLevel] = useState(1)
+  const [job, setJob] = useState<number>()
   const [start, setStart] = useState<number[]>([])
   useEffect(() => {
     const f = () => { setPage(read()); window.scrollTo(0, 0) }
@@ -36,8 +37,8 @@ export function App() {
         </nav>
       </header>
       <main>
-        {page === 'map' && <Explore key={raw.id + raw.name + start.join()} raw={raw} start={start} initialLevel={initialLevel} onNetwork={r => { setLevel(1); setStart([]); setRaw(r) }} />}
-        {page === 'planner' && <Planner open={open} />}
+        {page === 'map' && <Explore schedule={link => { setJob(link); location.hash = '#/planner' }} key={raw.id + raw.name + start.join()} raw={raw} start={start} initialLevel={initialLevel} onNetwork={(r, closed = []) => { setLevel(1); setStart(closed); setRaw(r) }} />}
+        {page === 'planner' && <Planner link={job} open={open} />}
         {page === 'findings' && <Findings open={open} />}
         {page === 'checks' && <Checks />}
         {page === 'limits' && <Limits />}

@@ -34,3 +34,20 @@ nav a, button { display: inline-block; height:auto; width:auto; appearance: none
 .planner .profile { padding: 16px; }
 .windows { margin: .6rem 0; grid-template-columns: repeat(4,1fr); }
 .planner .note { margin-bottom: 5px; }
+.lead h1 { width: 465px; }
+.lead { margin-bottom: 10px; }
+.tabs button { padding: .5rem .68rem .32rem; }
+.discovery { display: none; }
+.map { height: 430px; }
+.mapcard .actions { display:block; }
+.mapcard .actions button { margin-right: 8px; }
+.mapcard .intro { font-size:16px; }
+.outcome { gap: 9px; }
+.outcome p { font-size:16px; }
+.jobs { margin-bottom:8px; }
+.filters, .profile { padding: 12px; }
+.planner h1 + p { margin: 5px 0; }
+.recommend { padding: 17px; }
+.hours { height: 180px; }
+.caption { font-size:23px; padding:24px 28px; }
+.workresult { margin-bottom: 10px; }

@@ -12,6 +12,7 @@ export interface RawNetwork {
   demand: number[][]
   /** Nodes numbered below this may start or end trips but not carry through traffic. */
   firstThru?: number
+  calibration?: { free:number; target:number; tripsPerPair:number; index:number }
   lonLat?: boolean
 }
 export interface Net {

@@ -145,3 +145,9 @@ code { background: #e4e8dd; padding: .1rem .35rem; border-radius: 4px; font-size
   .hist div { min-width: 0; overflow-wrap: anywhere; }
   .tabs button { padding-inline: .7rem; }
 }
+.discovery { display:flex; align-items:center; flex-wrap:wrap; justify-content:space-between; gap:.6rem; background:#d4e7da; color:#063c2d; padding:.65rem 1.2rem; margin-bottom:1rem; border-radius:10px; }
+.discovery div { flex: 1 1 360px; }
+.discovery button { white-space:nowrap; }
+.jobs { margin-bottom:1rem; width:fit-content; }
+.contrast { margin-top:0; }
+.planner select { max-width:100%; }

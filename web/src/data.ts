@@ -1,4 +1,6 @@
 import type { RawNetwork } from './model.ts'
+import helsinki from '../../data/helsinki.json'
+import rHel from '../../results/helsinki.json'
 import nyc from '../../data/nyc.json'
 import rNYC from '../../results/nyc.json'
 import braess from '../../data/braess.json'
@@ -21,9 +23,9 @@ export interface Result {
   base: { avg: number; total: number; objective: number; maxSaving: number; relativeGap: number; flows: number[]; optimumAvg: number }
   oneWay: Row[]; twoWay: Row[]; sweep: Sweep[]; pairs: Record<string, PairSet>
 }
-export type NetId = 'braess' | 'siouxfalls' | 'town' | 'nyc'
-export const networks = { nyc, braess, siouxfalls: sioux, town } as unknown as Record<NetId, RawNetwork>
-export const results = { nyc: rNYC, braess: rBraess, siouxfalls: rSioux, town: rTown } as unknown as Record<NetId, Result>
+export type NetId = 'braess' | 'siouxfalls' | 'town' | 'nyc' | 'helsinki'
+export const networks = { helsinki, nyc, braess, siouxfalls: sioux, town } as unknown as Record<NetId, RawNetwork>
+export const results = { helsinki: rHel, nyc: rNYC, braess: rBraess, siouxfalls: rSioux, town: rTown } as unknown as Record<NetId, Result>
 export const towns = rTowns
 export const crossCheck = cross
 
@@ -58,3 +60,10 @@ export const signed = (x: number, d = 1) => {
 }
 /** Solver leftovers are far below display precision: show them as a bound, not as a false zero. */
 export const tiny = (x: number) => (x < 1e-7 ? 'under 0.0000001' : x < 0.001 ? x.toExponential(1) : fmt(x, 3))
+
+// Match the best connected single direction to its full street closure.
+export const helBest = results.helsinki.oneWay.reduce((a,b) => (a.pct ?? Infinity) < (b.pct ?? Infinity) ? a : b)
+export const helBoth = results.helsinki.twoWay.find(r => r.links.includes(helBest.links[0]))!
+export const helIndex = networks.helsinki.links.findIndex(l => l.id === helBest.links[0])
+export const helStreet = networks.helsinki.links[helIndex].street!
+export const helMinutes = (results.helsinki.base.avg - helBest.avg!) * results.helsinki.trips

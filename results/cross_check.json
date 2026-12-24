@@ -31,11 +31,19 @@
   },
   "nyc": {
    "cases": 255,
-   "largestAvgRelativeDifference": 2.3049895325755188e-11,
-   "largestPctPointDifference": 4.973004141817228e-7,
-   "largestFlowDifferenceTrips": 0.000011281604997748218,
-   "largestOptimumRelativeDifference": 4.440892098500626e-16,
-   "largestSaving": 8.436215725993179e-9
+   "largestAvgRelativeDifference": 7.373235355601082e-11,
+   "largestPctPointDifference": 4.953295151821635e-7,
+   "largestFlowDifferenceTrips": 4.589583113556728e-8,
+   "largestOptimumRelativeDifference": 2.220446049250313e-16,
+   "largestSaving": 9.566583969444764e-9
+  },
+  "helsinki": {
+   "cases": 1095,
+   "largestAvgRelativeDifference": 6.705636046433483e-11,
+   "largestPctPointDifference": 5.037487279258013e-7,
+   "largestFlowDifferenceTrips": 0.000009311316958360294,
+   "largestOptimumRelativeDifference": 5.551115123125783e-16,
+   "largestSaving": 9.99612037588804e-9
   }
  }
 }

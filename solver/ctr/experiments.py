@@ -7,15 +7,15 @@ from multiprocessing import Pool
 from .search import analyse, save, CERTIFIED, _town_job
 
 
-def neighbourhood(pool):
-    result = analyse(pool, "nyc", pairs=False)
+def neighbourhood(pool, name="nyc"):
+    result = analyse(pool, name, pairs=False)
     result["pairs"] = {}
     rows = result["oneWay"] + result["twoWay"]
     if max(r["maxSaving"] for r in [result["base"], *rows, *result["sweep"]]) > CERTIFIED:
-        raise ValueError("NYC equilibrium check failed")
-    save("nyc", result)
+        raise ValueError(f"{name} equilibrium check failed")
+    save(name, result)
     viable = sorted((r for r in rows if not r["cutOffTrips"]), key=lambda r: r["pct"])
-    print("NYC", len(viable), viable[0], viable[-1], flush=True)
+    print(name, len(viable), viable[0], viable[-1], flush=True)
 
 
 def trial(args):
@@ -38,7 +38,8 @@ def sensitivity(pool):
 
 if __name__ == "__main__":
     with Pool(min(4, os.cpu_count() or 1)) as pool:
-        if "--towns-only" not in sys.argv:
-            neighbourhood(pool)
-        if "--nyc-only" not in sys.argv:
+        for name in ("nyc", "helsinki"):
+            if len(sys.argv) == 1 or f"--{name}-only" in sys.argv:
+                neighbourhood(pool, name)
+        if len(sys.argv) == 1 or "--towns-only" in sys.argv:
             sensitivity(pool)

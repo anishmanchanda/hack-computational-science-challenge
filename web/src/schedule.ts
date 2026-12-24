@@ -21,14 +21,14 @@ export const profiles = {
 export const clock = (hour: number) => String(hour).padStart(2, '0') + ':00'
 
 /** Enumerate contiguous windows in a shift. Sum trip-minutes against each hour's open network. */
-export function schedule(profile: number[], start: number, end: number, duration: number, road = -1) {
+export function schedule(profile: number[], start: number, end: number, duration: number, road: number) {
   const hours = profile.map((level, hour) => {
     const saved = study.sweep.find(s => s.level === level)!
     return { hour, level, saved, trips: study.trips * level }
   })
   const plans = []
   for (const s of available) {
-    if (road !== -1 && road !== s.i) continue
+    if (road !== s.i) continue
     for (let h = start; h + duration <= end; h++) {
       let delay = 0, faster = 0, slower = 0, same = 0
       const window = hours.slice(h, h + duration)

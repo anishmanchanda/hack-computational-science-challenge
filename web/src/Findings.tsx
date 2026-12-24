@@ -1,11 +1,13 @@
 import { available, segments } from './schedule.ts'
 import { Sensitivity } from './Sensitivity.tsx'
-import { closureName, download, fmt, networks, results, signed, towns, type NetId, type Row } from './data.ts'
+import { helBest, helBoth, helMinutes, helStreet, closureName, download, fmt, networks, results, signed, towns, type NetId, type Row } from './data.ts'
 
 const names = (id: NetId, ids: number[]) => closureName(networks[id], ids.map(l => networks[id].links.findIndex(k => k.id === l)))
 const ranked = (rows: Row[]) => rows.filter(r => r.pct !== null).sort((a, b) => a.pct! - b.pct!)
 
 export function Findings({ open }: { open: (id: NetId, links?: number[]) => void }) {
+  const hel = results.helsinki
+  const trials = [...hel.oneWay, ...hel.twoWay]
   const ny = [...results.nyc.oneWay, ...results.nyc.twoWay]
   const sf = results.siouxfalls, bestSf = ranked([...sf.oneWay, ...sf.twoWay])[0]
   const roads = ranked(sf.twoWay), worst = roads.slice(-5).reverse()
@@ -23,13 +25,15 @@ export function Findings({ open }: { open: (id: NetId, links?: number[]) => void
   const bins = [[0, 0.1], [0.1, 0.25], [0.25, 0.5], [0.5, 1], [1, 2]], counts = bins.map(([a, b]) => gains.filter(g => g > a && g <= b).length)
   return (
     <div className="prose">
-      <h1>No single closure helped at baseline in Sioux Falls or our NYC scenario.</h1>
-      <p className="big">The textbook shortcut saves time when closed. The effect also appeared in some generated towns. What changes when we use a mapped neighbourhood?</p>
+      <h1>One direction saves {fmt(helMinutes,0)} trip-minutes. Closing both costs time.</h1>
+      <p className="big">In our Helsinki simulation, closing <button className="link" onClick={()=>open('helsinki',helBest.links)}>{helStreet} {names('helsinki',helBest.links)}</button> cuts the average by {fmt((hel.base.avg-helBest.avg!)*60,2)} seconds. That adds up over {fmt(hel.trips,0)} hourly trips, but {fmt(helBest.slower!,0)} get slower.</p>
+      <p>Close <button className="link" onClick={()=>open('helsinki',helBoth.links)}>both directions</button> and average time rises {fmt(helBoth.pct!,2)}%. We tested {trials.length} closures at baseline. {trials.filter(r=>r.pct!==null && r.pct < -0.01).length} helped. The model uses assumed traffic and a simplified map. <a href="#/limits">See the calibration</a>.</p>
 
       <table>
         <thead><tr><th>Network</th><th>Closures tested</th><th>That help</th><th>Best result</th></tr></thead>
         <tbody>
           <tr><td>Textbook, 4 places</td><td>{results.braess.oneWay.length + results.braess.twoWay.length}</td><td>1</td><td><button className="link" onClick={() => open('braess', [3])}>{signed(results.braess.oneWay[2].pct!)}</button></td></tr>
+          <tr><td>Helsinki, simulated baseline</td><td>{trials.length}</td><td>{trials.filter(r=>r.pct!==null && r.pct < -0.01).length}</td><td><button className="link" onClick={()=>open('helsinki',helBest.links)}>{signed(helBest.pct!,2)}</button></td></tr>
           <tr><td>NYC, simulated baseline</td><td>{ny.length}</td><td>{ny.filter(r => r.pct !== null && r.pct < -0.01).length}</td><td><button className="link" onClick={() => open('nyc', ranked(ny)[0].links)}>{signed(ranked(ny)[0].pct!, 2)}</button></td></tr>
           <tr><td>Sioux Falls, published traffic</td><td>{sf.oneWay.length + sf.twoWay.length}</td><td>{[...sf.oneWay, ...sf.twoWay].filter(r => r.pct !== null && r.pct < -0.01).length}</td><td><button className="link" onClick={() => open('siouxfalls', bestSf.links)}>{signed(bestSf.pct!)}</button></td></tr>
           <tr><td>Sioux Falls, same-kind pairs</td><td>{fmt(pairTested, 0)}</td><td>{pairHelp}</td><td>{signed(Math.min(...pairs.map(p => p.best[0].pct!)))}</td></tr>
@@ -70,7 +74,7 @@ export function Findings({ open }: { open: (id: NetId, links?: number[]) => void
       <Sensitivity />
       <h2>Take the results</h2>
       <div className="actions">
-        {(['nyc', 'siouxfalls', 'braess', 'town'] as const).map(id => <button key={id} className="plain" onClick={() => download(`${id}.json`, JSON.stringify(results[id], null, 1))}>{networks[id].name}</button>)}
+        {(['helsinki', 'nyc', 'siouxfalls', 'braess', 'town'] as const).map(id => <button key={id} className="plain" onClick={() => download(`${id}.json`, JSON.stringify(results[id], null, 1))}>{networks[id].name}</button>)}
         <button className="plain" onClick={() => download('towns.json', JSON.stringify(towns, null, 1))}>All generated towns</button>
       </div>
       <p className="note"><code>./reproduce.sh</code> in the repository recomputes every figure on this page.</p>

@@ -24,7 +24,7 @@ export function Sensitivity() {
       <tbody>{Object.entries(layouts).map(([key, name]) => <tr key={key}><th>{name}</th>
         {[2,4].map(p => <td key={p}>{rate(connected.filter(r => r.layout === key && r.power === p))}</td>)}</tr>)}</tbody>
     </table>
-    <p>Rings with spokes had the highest share at both powers. The power matters because moving flow off an overloaded street buys a larger time saving when its cost curve is steeper. Rings also offer more closures to try. This comparison cannot separate those effects.</p>
+    <p>Rings with spokes had the highest share at both powers. One hypothesis is that a steeper curve rewards rerouting off bottlenecks. Another is that rings benefit from more candidate closures. We did not measure bottleneck relief or match the number of candidates, so neither mechanism is established.</p>
     <table>
       <thead><tr><th>Factor</th><th>Settings and helpful shares</th></tr></thead>
       <tbody>{(['side', 'load', 'power'] as const).map(key => <tr key={key}>

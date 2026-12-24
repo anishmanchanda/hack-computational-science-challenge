@@ -1,22 +1,23 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { OwnNetwork } from './OwnNetwork.tsx'
 import { RoadMap, colour } from './RoadMap.tsx'
-import { bestTownClosure, closureName, download, fmt, label, linkName, networks, results, signed, tiny, towns, type NetId } from './data.ts'
+import { helIndex, helStreet, helMinutes, bestTownClosure, closureName, download, fmt, label, linkName, networks, results, signed, tiny, towns, type NetId } from './data.ts'
 import { build, reverseOf, type RawNetwork } from './model.ts'
 import { change, compareTrips, optimum, rank, settle, sortRanked, type Ranked, type State } from './study.ts'
 
-const TABS: [NetId, string][] = [['braess', 'Textbook'], ['siouxfalls', 'Sioux Falls'], ['nyc', 'NYC'], ['town', 'Generated town']]
+const TABS: [NetId, string][] = [['braess', 'Textbook'], ['siouxfalls', 'Sioux Falls'], ['nyc', 'NYC'], ['helsinki', 'Helsinki'], ['town', 'Generated town']]
 const INTRO: Record<string, string> = {
   braess: '4,000 drivers go from Start to End. The road from A to B is a free shortcut. Close it and see what happens.',
   siouxfalls: 'The standard research network: 24 places, 76 one-way links, 360,600 trips. Try to find a road worth closing. Crowded places are drawn slightly apart.',
-  nyc: 'Upper West Side, Manhattan · 2022 street layout with simulated trips. Try West 91st Street (35 → 21), or compare work times in Roadworks.',
+  nyc: 'Upper West Side · Simulated demand on a 2022 map. Close a segment to plan repairs.',
+  helsinki: 'Helsinki · Simulated trips on a simplified street map. Compare one direction with both.',
   town: `A made-up town, picked because it has the most helpful closure of the ${towns.connected} we generated. Close ${bestTownClosure} first.`,
 }
 const maxLevel = (raw: RawNetwork) => (raw.id === 'braess' ? 2.5 : 2)
 
-export function Explore({ raw, start, initialLevel, onNetwork }: { initialLevel: number; raw: RawNetwork; start: number[]; onNetwork: (r: RawNetwork) => void }) {
+export function Explore({ raw, start, initialLevel, onNetwork, schedule }: { schedule: (link:number) => void; initialLevel: number; raw: RawNetwork; start: number[]; onNetwork: (r: RawNetwork, closed?: number[]) => void }) {
   const [level, setLevel] = useState(initialLevel)
-  const [whole, setWhole] = useState(true)
+  const [whole, setWhole] = useState(start.length !== 1 || reverseOf(raw,start[0]) === null)
   const [closed, setClosed] = useState<number[]>(start)
   const [focus, setFocus] = useState<number | null>(null)
   const [own, setOwn] = useState(raw.id === 'own')
@@ -30,20 +31,35 @@ export function Explore({ raw, start, initialLevel, onNetwork }: { initialLevel:
   }
   const pick = (id: NetId) => { setOwn(false); onNetwork(networks[id]) }
   const shown = focus ?? null
+  const hel = raw.id === 'helsinki'
+  const compare = (both: boolean) => {
+    setWhole(both)
+    setClosed(both ? [helIndex, reverseOf(raw, helIndex)!] : [helIndex])
+  }
+  const job = raw.id === 'nyc' && closed.length && closed.every(i => i === closed[0] || i === reverseOf(raw,closed[0])) ? raw.links[closed[0]].id : null
 
   return (
     <>
       <div className="lead">
-        <h1>Which road would you close to make trips faster?</h1>
+        <h1>{hel ? 'One direction or both?' : raw.id === 'braess' && level === 1 ? `Close a shortcut. Save ${fmt(results.braess.base.avg-results.braess.oneWay[2].avg!,0)} minutes.` : 'Which road would you close?'}</h1>
         <div className="tabs" role="group" aria-label="Network">
           {TABS.map(([id, name]) => <button key={id} aria-pressed={!own && raw.id === id} onClick={() => pick(id)}>{name}</button>)}
           <button aria-pressed={own} onClick={() => setOwn(true)}>Your own</button>
         </div>
       </div>
+      {!own && raw.id === 'braess' && <div className="discovery">
+        <div><b>Helsinki simulation</b> · Closing one direction saves {fmt(helMinutes,0)} trip-minutes in an hour. Closing both slows traffic.</div>
+        <button onClick={() => onNetwork(networks.helsinki,[helIndex])}>Try {helStreet} →</button>
+      </div>}
       {own && <OwnNetwork loaded={raw.id === 'own' ? raw.name : null} onLoad={onNetwork} />}
       <div className="explore">
         <section className="mapcard" aria-label="Map">
-          <p className="intro">{INTRO[raw.id] ?? `${raw.name}: ${raw.nodes.length} places, ${raw.links.length} links. Click a road to close it.`}{raw.id === 'nyc' && <> <a className="note" href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a></>}</p>
+          <p className="intro">{INTRO[raw.id] ?? `${raw.name}: ${raw.nodes.length} places, ${raw.links.length} links. Click a road to close it.`}{(raw.id === 'nyc' || hel) && <> <a className="note" href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a></>}</p>
+          {hel && <div className="actions contrast">
+            <button className={closed.length===1 && closed.includes(helIndex) ? '' : 'plain'} onClick={() => compare(false)}>{helStreet} {linkName(raw, helIndex)}</button>
+            <button className={closed.length===2 && closed.includes(helIndex) && closed.includes(reverseOf(raw, helIndex)!) ? '' : 'plain'} onClick={() => compare(true)}>Both directions</button>
+            <button className="plain" onClick={() => setClosed([])}>All open</button>
+          </div>}
           <RoadMap raw={raw} rep={after.rep} closed={closed} focus={focus} onFocus={setFocus} onToggle={toggle} />
           <p className="readout" aria-live="off">
             {shown === null
@@ -52,13 +68,14 @@ export function Explore({ raw, start, initialLevel, onNetwork }: { initialLevel:
                 ? <><b>{raw.links[shown].street} {linkName(raw, shown)}</b> is closed. It carried {fmt(before.rep.v[shown], 0)} trips.</>
                 : <><b>{raw.links[shown].street} {linkName(raw, shown)}</b> carries {fmt(after.rep.v[shown], 0)} trips and takes {fmt(after.rep.t[shown])} {raw.timeUnit}, against {fmt(raw.links[shown].fft ?? raw.links[shown].a ?? 0)} when empty.</>}
           </p>
+          {job !== null && <div className="actions"><button onClick={() => schedule(job)}>Plan work on this whole segment →</button></div>}
           <div className="mapfoot">
             <div className="legend" aria-label="Road colour shows the share of driving time that is congestion delay">
               <span>Delay share of driving time: 0%</span>
               {[0.1, 0.3, 0.5, 0.7, 0.9].map(x => <i key={x} style={{ background: colour(x) }} />)}
               <span>100%. Wider means more trips.</span>
             </div>
-            <label><input type="checkbox" checked={whole} onChange={e => setWhole(e.target.checked)} /> Close both directions</label>
+            <label><input type="checkbox" checked={whole} onChange={e => { setWhole(e.target.checked); setClosed([]) }} /> Close both directions</label>
             <button className="plain" disabled={!closed.length} onClick={() => setClosed([])}>Reopen all roads</button>
           </div>
         </section>
@@ -78,17 +95,19 @@ function Outcome({ raw, before, after, closed, best, level }: { raw: RawNetwork;
   const pct = change(before.rep, after.rep), who = compareTrips(before.net, before.rep.odTime, after.rep.odTime)
   const trips = who.faster + who.slower + who.same + who.cutOff
   const kind = !closed.length ? '' : cut > 0 ? 'bad' : pct < -0.01 ? 'good' : pct > 0.01 ? 'bad' : ''
+  const digits = raw.id === 'braess' ? 1 : raw.id === 'helsinki' ? 3 : 2
   const ok = after.rep.valid && after.rep.maxSaving < 1e-5
   return (
     <aside className={`outcome ${kind}`} aria-label="Result">
       <div className="sign" aria-live="polite">
         <span>Average trip{level !== 1 && ` at ${fmt(level, 2)}× traffic`}</span>
-        <strong data-testid="avg">{fmt(after.rep.avg, raw.id === 'braess' ? 1 : 2)}<small> {u}</small></strong>
+        <strong data-testid="avg">{fmt(after.rep.avg, digits)}<small> {u}</small></strong>
         {closed.length > 0 && <em data-testid="verdict">
-          {cut > 0 ? `${fmt(cut, 0)} trips have no route left` : Math.abs(pct) <= 0.01 ? 'No change worth naming' : `${fmt(Math.abs(pct), Math.abs(pct) < 1 ? 2 : 1)}% ${pct < 0 ? 'faster' : 'slower'}, was ${fmt(before.rep.avg, raw.id === 'braess' ? 1 : 2)}`}
+          {cut > 0 ? `${fmt(cut, 0)} trips have no route left` : Math.abs(pct) <= 0.01 ? 'No change worth naming' : `${fmt(Math.abs(pct), Math.abs(pct) < 1 ? 2 : 1)}% ${pct < 0 ? 'faster' : 'slower'}, was ${fmt(before.rep.avg, digits)}`}
         </em>}
       </div>
       {closed.length > 0 && <p className="closedlist">Closed: {closed.length <= 2 && new Set(closed.map(i => raw.links[i].street)).size === 1 && raw.links[closed[0]].street ? raw.links[closed[0]].street + ' ' : ''}{closureName(raw, closed)}</p>}
+      {raw.id === 'helsinki' && closed.length > 0 && !cut && Math.abs(pct)>0.01 && <p><b>{fmt(Math.abs(before.rep.totalTime - after.rep.totalTime))} trip-minutes {pct < 0 ? 'saved' : 'added'}</b> across {fmt(trips,0)} simulated trips in one hour.</p>}
       {closed.length > 0 && (
         <div className="who">
           <h2>Who gains, who pays</h2>
@@ -129,7 +148,7 @@ function Demand({ raw, closed, level, setLevel }: { raw: RawNetwork; closed: num
     setCurve([])
     if (!closed.length) return
     let live = true, k = 1
-    const steps = raw.id === 'braess' ? 50 : raw.links.length > 200 ? 8 : 20, got: { x: number; y: number | null }[] = []
+    const steps = raw.id === 'braess' ? 50 : raw.links.length > 200 && raw.id !== 'helsinki' ? 8 : 20, got: { x: number; y: number | null }[] = []
     const run = () => {
       if (!live) return
       const until = performance.now() + 25
@@ -156,12 +175,13 @@ function Demand({ raw, closed, level, setLevel }: { raw: RawNetwork; closed: num
     <section className="demand">
       <div>
         <h2>Change the traffic</h2>
-        <label htmlFor="level"><b>{fmt(text, 2)}×</b> the {raw.id === 'siouxfalls' ? 'published' : raw.id === 'nyc' ? 'simulated baseline' : 'normal'} number of trips</label>
+        <label htmlFor="level"><b>{fmt(text, 2)}×</b> the {raw.id === 'siouxfalls' ? 'published' : raw.id === 'nyc' || raw.id === 'helsinki' ? 'simulated baseline' : 'normal'} number of trips</label>
         <input id="level" type="range" min={0.1} max={max} step={0.05} value={text}
           onChange={e => { setText(Number(e.target.value)); setLevel(Number(e.target.value)) }} />
         {level !== 1 && <button className="plain" onClick={() => setLevel(1)}>Back to 1×</button>}
         <p data-testid="range">{!closed.length ? 'Close a road to see at which traffic levels it helps or hurts.'
           : !pts.length ? curve.length ? 'Some trips are cut off. There is no comparable average.' : 'Working…'
+          : helps.length && raw.id === 'helsinki' ? <>Helpful at these tested levels: <b>{helps.map(p=>fmt(p.x,1)+'×').join(', ')}</b>.</>
           : helps.length ? <>This closure helps from about <b>{fmt(helps[0].x, 2)}×</b> to <b>{fmt(helps[helps.length - 1].x, 2)}×</b>{helps[helps.length - 1].x >= max && ' (the end of this scale)'} and not at the other levels tested.</>
           : <>This closure does not help at any of the {pts.length} traffic levels tested.</>}</p>
       </div>

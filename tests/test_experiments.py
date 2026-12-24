@@ -4,7 +4,7 @@ from itertools import product
 
 import pytest
 
-from ctr import experiments, model, search, towns
+from ctr import calibrate, experiments, model, search, towns
 
 
 def result(name):
@@ -15,7 +15,7 @@ def test_neighbourhood_inputs_and_coverage():
     net = model.load("nyc")
     raw = json.loads((model.ROOT / "data/nyc.json").read_text())
     assert len(set(n["osm"] for n in raw["nodes"])) == net.n
-    assert len(net.q) == net.n * (net.n - 1) and (net.q == 3).all()
+    assert len(net.q) == net.n * (net.n - 1) and (net.q == 6).all()
     assert len(set(zip(net.tail, net.head))) == net.m
     assert all(l["metres"] > 0 and l["street"] for l in raw["links"])
     assert not search.solve_checked(net)[1]["cut_off_trips"]
@@ -53,3 +53,27 @@ def test_sensitivity_design_and_replay():
         a, b = (towns.town(**settings, power=p) for p in (2, 4))
         assert a["nodes"] == b["nodes"] and a["demand"] == b["demand"]
         assert all({**link, "power": 4} == other for link, other in zip(a["links"], b["links"], strict=True))
+
+
+@pytest.mark.parametrize("name", ["nyc", "helsinki"])
+def test_congestion_target(name):
+    raw = json.loads((model.ROOT / f"data/{name}.json").read_text())
+    saved = raw["calibration"]
+    assert calibrate.fit(raw)["calibration"] == pytest.approx(saved)
+    assert result(name)["base"]["avg"] / saved["free"] == pytest.approx(saved["index"])
+    assert abs(saved["index"] - 1.35) < 0.01
+    assert all(n == saved["tripsPerPair"] for a, b, n in raw["demand"])
+
+
+def test_helsinki_gain_reverses_when_closed_both_ways():
+    net = model.load("helsinki")
+    assert net.n > model.load("nyc").n
+    assert len(set(zip(net.tail, net.head))) == net.m
+    r = result("helsinki")
+    assert all(l["tested"] == len(r["oneWay"]) + len(r["twoWay"]) for l in r["sweep"])
+    assert len(r["sweep"]) == len(search.LEVELS)
+    gains = [x for x in r["oneWay"] + r["twoWay"] if x["pct"] is not None and x["pct"] < search.HELPS]
+    assert len(gains) == 1 and gains[0]["links"] == [23]
+    assert gains[0]["slower"] > 0 and gains[0]["faster"] > 0
+    assert next(x for x in r["twoWay"] if 23 in x["links"])["pct"] > 0
+    assert next(x for x in r["sweep"] if x["level"] == 1.2)["pctByOption"][22] > 0
