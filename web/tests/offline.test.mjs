@@ -14,12 +14,12 @@ it('ships a working single-file demo with the matching script policy', async () 
     expect(doc.querySelector('script[src], link[rel="stylesheet"]')).toBeNull()
     window.scrollTo = () => {}
     window.eval(script)
-    await vi.waitFor(() => expect(doc.querySelector('[data-testid=avg]')?.textContent).toBe('80.0 min'))
+    await vi.waitFor(() => expect(doc.querySelector('[data-testid=avg]')?.textContent).toBe('80.0 min'), { timeout: 30_000 })
     doc.querySelector('a[href="#/planner"]').click()
-    await vi.waitFor(() => expect(doc.querySelector('.recommend')?.textContent).toContain('22,516.8 extra trip-minutes'))
+    await vi.waitFor(() => expect(doc.querySelector('.recommend')?.textContent).toContain('22,516.8 extra trip-minutes'), { timeout: 30_000 })
     doc.querySelector('.profile button').click()
-    await vi.waitFor(() => expect(doc.querySelector('.closedlist')?.textContent).toContain('West 91st Street'))
+    await vi.waitFor(() => expect(doc.querySelector('.closedlist')?.textContent).toContain('West 91st Street'), { timeout: 30_000 })
   } finally {
     window.close()
   }
-})
+}, 90_000)

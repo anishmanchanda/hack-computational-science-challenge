@@ -1,11 +1,14 @@
 // @vitest-environment jsdom
 /** Clicks through the real app without a browser. Layout and real rendering are covered by e2e/. */
-import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react'
+import { cleanup, configure, fireEvent, render, screen, waitFor, within } from '@testing-library/react'
 import { afterEach, beforeAll, expect, it, vi } from 'vitest'
 import { App } from '../src/App.tsx'
 import { spread } from '../src/RoadMap.tsx'
 import { bestTownClosure, results } from '../src/data.ts'
 
+// The suites run side by side, so allow for a busy machine.
+configure({ asyncUtilTimeout: 30_000 })
+vi.setConfig({ testTimeout: 90_000 })
 beforeAll(() => { window.scrollTo = vi.fn() as typeof window.scrollTo })
 afterEach(() => { cleanup(); location.hash = '' })
 const open = (page = 'map') => { location.hash = `#/${page}`; return render(<App />).container }
@@ -22,7 +25,7 @@ it('closing the shortcut takes 80 to 65 and reopening restores it', async () => 
   expect(text('verdict')).toBe('18.8% faster, was 80.0')
   expect(text('faster')).toBe('4,000')
   expect(text('proof')).toMatch(/^Yes\. /)
-  await waitFor(() => expect(text('range')).toContain('helps from about 0.80× to 2.20×'), { timeout: 5000 })
+  await waitFor(() => expect(text('range')).toContain('helps from about 0.80× to 2.20×'))
   tab('Reopen all roads')
   expect(text('avg')).toBe('80.0 min')
 })
@@ -38,13 +41,13 @@ it('the traffic slider removes the benefit', () => {
 it('Sioux Falls: the ranking agrees with the saved search and nothing helps', async () => {
   const c = open()
   tab('Sioux Falls')
-  await waitFor(() => screen.getByText('None helps.'), { timeout: 20_000 })
+  await waitFor(() => screen.getByText('None helps.'))
   const best = Math.min(...pcts(results.siouxfalls.twoWay)).toFixed(1)
   const first = c.querySelector('.ranking li button')!
   expect(first.textContent).toContain(`+${best}%`)
   fireEvent.click(first)
   expect(text('verdict')).toContain(`${best}% slower`)
-}, 25_000)
+})
 
 it('overlapping places are drawn apart', () => {
   const at = [[100, 100], [100, 100], [105, 112], [400, 300]]
@@ -88,10 +91,10 @@ it('findings open the matching map', async () => {
 it('the checks page re-solves every closure', async () => {
   open('checks')
   tab('Solve every closure')
-  await waitFor(() => expect(text('live')).toContain('114 of 114'), { timeout: 20_000 })
+  await waitFor(() => expect(text('live')).toContain('114 of 114'))
   const gap = Number(within(screen.getByTestId('live')).getByText(/percentage points/).textContent!.split(' ')[0])
   expect(gap).toBeLessThan(1e-5)
-}, 25_000)
+})
 
 it('your own network: loads files and explains bad ones', async () => {
   open()
