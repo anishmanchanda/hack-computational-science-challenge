@@ -1,0 +1,12 @@
+.venv/
+node_modules/
+.cache/
+dist/
+__pycache__/
+.pytest_cache/
+test-results/
+playwright-report/
+.claude/
+.hackpilot/
+*.log
+.DS_Store

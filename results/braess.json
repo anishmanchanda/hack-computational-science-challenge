@@ -1,0 +1,539 @@
+{
+ "network": "braess",
+ "trips": 4000.0,
+ "base": {
+  "avg": 80.0,
+  "total": 320000.0,
+  "objective": 160000.0,
+  "maxSaving": 0.0,
+  "relativeGap": 0.0,
+  "flows": [
+   4000.0,
+   0.0,
+   4000.0,
+   0.0,
+   4000.0
+  ],
+  "optimumAvg": 64.68749999999997
+ },
+ "oneWay": [
+  {
+   "links": [
+    1
+   ],
+   "cutOffTrips": 0.0,
+   "maxSaving": 0.0,
+   "avg": 85.0,
+   "pct": 6.25,
+   "faster": 0.0,
+   "slower": 4000.0,
+   "same": 0.0
+  },
+  {
+   "links": [
+    2
+   ],
+   "cutOffTrips": 0.0,
+   "maxSaving": 0.0,
+   "avg": 80.0,
+   "pct": 0.0,
+   "faster": 0.0,
+   "slower": 0.0,
+   "same": 4000.0
+  },
+  {
+   "links": [
+    3
+   ],
+   "cutOffTrips": 0.0,
+   "maxSaving": 0.0,
+   "avg": 65.0,
+   "pct": -18.75,
+   "faster": 4000.0,
+   "slower": 0.0,
+   "same": 0.0
+  },
+  {
+   "links": [
+    4
+   ],
+   "cutOffTrips": 0.0,
+   "maxSaving": 0.0,
+   "avg": 80.0,
+   "pct": 0.0,
+   "faster": 0.0,
+   "slower": 0.0,
+   "same": 4000.0
+  },
+  {
+   "links": [
+    5
+   ],
+   "cutOffTrips": 0.0,
+   "maxSaving": 0.0,
+   "avg": 85.0,
+   "pct": 6.25,
+   "faster": 0.0,
+   "slower": 4000.0,
+   "same": 0.0
+  }
+ ],
+ "twoWay": [],
+ "sweep": [
+  {
+   "level": 0.1,
+   "avg": 8.0,
+   "optimumAvg": 8.0,
+   "bestPct": 0.0,
+   "bestLinks": [
+    2
+   ],
+   "helpful": 0,
+   "tested": 5,
+   "maxSaving": 0.0,
+   "pctByOption": [
+    512.5,
+    0.0,
+    487.5,
+    0.0,
+    512.5
+   ]
+  },
+  {
+   "level": 0.2,
+   "avg": 16.0,
+   "optimumAvg": 16.0,
+   "bestPct": 0.0,
+   "bestLinks": [
+    2
+   ],
+   "helpful": 0,
+   "tested": 5,
+   "maxSaving": 0.0,
+   "pctByOption": [
+    231.25,
+    0.0,
+    206.25,
+    0.0,
+    231.25
+   ]
+  },
+  {
+   "level": 0.3,
+   "avg": 24.0,
+   "optimumAvg": 24.0,
+   "bestPct": 0.0,
+   "bestLinks": [
+    2
+   ],
+   "helpful": 0,
+   "tested": 5,
+   "maxSaving": 0.0,
+   "pctByOption": [
+    137.5,
+    0.0,
+    112.5,
+    0.0,
+    137.5
+   ]
+  },
+  {
+   "level": 0.4,
+   "avg": 32.0,
+   "optimumAvg": 32.0,
+   "bestPct": 0.0,
+   "bestLinks": [
+    2
+   ],
+   "helpful": 0,
+   "tested": 5,
+   "maxSaving": 0.0,
+   "pctByOption": [
+    90.625,
+    0.0,
+    65.625,
+    0.0,
+    90.625
+   ]
+  },
+  {
+   "level": 0.5,
+   "avg": 40.0,
+   "optimumAvg": 40.0,
+   "bestPct": 0.0,
+   "bestLinks": [
+    2
+   ],
+   "helpful": 0,
+   "tested": 5,
+   "maxSaving": 0.0,
+   "pctByOption": [
+    62.5,
+    0.0,
+    37.5,
+    0.0,
+    62.5
+   ]
+  },
+  {
+   "level": 0.6,
+   "avg": 48.0,
+   "optimumAvg": 47.81249999999998,
+   "bestPct": 0.0,
+   "bestLinks": [
+    2
+   ],
+   "helpful": 0,
+   "tested": 5,
+   "maxSaving": 0.0,
+   "pctByOption": [
+    43.75,
+    0.0,
+    18.75,
+    0.0,
+    43.75
+   ]
+  },
+  {
+   "level": 0.7,
+   "avg": 56.0,
+   "optimumAvg": 53.8392857142857,
+   "bestPct": 0.0,
+   "bestLinks": [
+    2
+   ],
+   "helpful": 0,
+   "tested": 5,
+   "maxSaving": 0.0,
+   "pctByOption": [
+    30.357143,
+    0.0,
+    5.357143,
+    0.0,
+    30.357143
+   ]
+  },
+  {
+   "level": 0.8,
+   "avg": 64.0,
+   "optimumAvg": 58.35937499999999,
+   "bestPct": -4.6875,
+   "bestLinks": [
+    3
+   ],
+   "helpful": 1,
+   "tested": 5,
+   "maxSaving": 0.0,
+   "pctByOption": [
+    20.3125,
+    0.0,
+    -4.6875,
+    0.0,
+    20.3125
+   ]
+  },
+  {
+   "level": 0.9,
+   "avg": 72.0,
+   "optimumAvg": 61.875,
+   "bestPct": -12.5,
+   "bestLinks": [
+    3
+   ],
+   "helpful": 1,
+   "tested": 5,
+   "maxSaving": 0.0,
+   "pctByOption": [
+    12.5,
+    0.0,
+    -12.5,
+    0.0,
+    12.5
+   ]
+  },
+  {
+   "level": 1.0,
+   "avg": 80.0,
+   "optimumAvg": 64.68749999999997,
+   "bestPct": -18.75,
+   "bestLinks": [
+    3
+   ],
+   "helpful": 1,
+   "tested": 5,
+   "maxSaving": 0.0,
+   "pctByOption": [
+    6.25,
+    0.0,
+    -18.75,
+    0.0,
+    6.25
+   ]
+  },
+  {
+   "level": 1.1,
+   "avg": 88.0,
+   "optimumAvg": 66.98863636363636,
+   "bestPct": -23.863636363636363,
+   "bestLinks": [
+    3
+   ],
+   "helpful": 1,
+   "tested": 5,
+   "maxSaving": 0.0,
+   "pctByOption": [
+    1.136364,
+    0.0,
+    -23.863636,
+    0.0,
+    1.136364
+   ]
+  },
+  {
+   "level": 1.2,
+   "avg": 90.00000000000077,
+   "optimumAvg": 69.0,
+   "bestPct": -23.333333333333982,
+   "bestLinks": [
+    3
+   ],
+   "helpful": 1,
+   "tested": 5,
+   "maxSaving": 2.0020252122776583e-10,
+   "pctByOption": [
+    3.333333,
+    3.333333,
+    -23.333333,
+    3.333333,
+    3.333333
+   ]
+  },
+  {
+   "level": 1.3,
+   "avg": 90.0,
+   "optimumAvg": 71.0,
+   "bestPct": -21.111111111111114,
+   "bestLinks": [
+    3
+   ],
+   "helpful": 1,
+   "tested": 5,
+   "maxSaving": 0.0,
+   "pctByOption": [
+    7.777778,
+    7.777778,
+    -21.111111,
+    7.777778,
+    7.777778
+   ]
+  },
+  {
+   "level": 1.4,
+   "avg": 89.99999999999999,
+   "optimumAvg": 73.0,
+   "bestPct": -18.88888888888888,
+   "bestLinks": [
+    3
+   ],
+   "helpful": 1,
+   "tested": 5,
+   "maxSaving": 0.0,
+   "pctByOption": [
+    12.222222,
+    12.222222,
+    -18.888889,
+    12.222222,
+    12.222222
+   ]
+  },
+  {
+   "level": 1.5,
+   "avg": 89.99999999999999,
+   "optimumAvg": 75.0,
+   "bestPct": -16.66666666666665,
+   "bestLinks": [
+    3
+   ],
+   "helpful": 1,
+   "tested": 5,
+   "maxSaving": 0.0,
+   "pctByOption": [
+    16.666667,
+    16.666667,
+    -16.666667,
+    16.666667,
+    16.666667
+   ]
+  },
+  {
+   "level": 1.6,
+   "avg": 90.0,
+   "optimumAvg": 77.0,
+   "bestPct": -14.444444444444448,
+   "bestLinks": [
+    3
+   ],
+   "helpful": 1,
+   "tested": 5,
+   "maxSaving": 0.0,
+   "pctByOption": [
+    21.111111,
+    21.111111,
+    -14.444444,
+    21.111111,
+    21.111111
+   ]
+  },
+  {
+   "level": 1.7,
+   "avg": 90.0,
+   "optimumAvg": 79.0,
+   "bestPct": -12.2222222222222,
+   "bestLinks": [
+    3
+   ],
+   "helpful": 1,
+   "tested": 5,
+   "maxSaving": 0.0,
+   "pctByOption": [
+    25.555556,
+    25.555556,
+    -12.222222,
+    25.555556,
+    25.555556
+   ]
+  },
+  {
+   "level": 1.8,
+   "avg": 90.0,
+   "optimumAvg": 81.0,
+   "bestPct": -9.999999999999998,
+   "bestLinks": [
+    3
+   ],
+   "helpful": 1,
+   "tested": 5,
+   "maxSaving": 0.0,
+   "pctByOption": [
+    30.0,
+    30.0,
+    -10.0,
+    30.0,
+    30.0
+   ]
+  },
+  {
+   "level": 1.9,
+   "avg": 89.99999999999999,
+   "optimumAvg": 83.0,
+   "bestPct": -7.777777777777761,
+   "bestLinks": [
+    3
+   ],
+   "helpful": 1,
+   "tested": 5,
+   "maxSaving": 5.684341886080801e-13,
+   "pctByOption": [
+    34.444444,
+    34.444444,
+    -7.777778,
+    34.444444,
+    34.444444
+   ]
+  },
+  {
+   "level": 2.0,
+   "avg": 90.0,
+   "optimumAvg": 85.0,
+   "bestPct": -5.555555555555558,
+   "bestLinks": [
+    3
+   ],
+   "helpful": 1,
+   "tested": 5,
+   "maxSaving": 0.0,
+   "pctByOption": [
+    38.888889,
+    38.888889,
+    -5.555556,
+    38.888889,
+    38.888889
+   ]
+  }
+ ],
+ "pairs": {
+  "oneWay": {
+   "tested": 10,
+   "cutOff": 3,
+   "helpful": 0,
+   "best": [
+    {
+     "links": [
+      2,
+      4
+     ],
+     "cutOffTrips": 0.0,
+     "maxSaving": 0.0,
+     "avg": 80.0,
+     "pct": 0.0,
+     "faster": 0.0,
+     "slower": 0.0,
+     "same": 4000.0
+    },
+    {
+     "links": [
+      1,
+      3
+     ],
+     "cutOffTrips": 0.0,
+     "maxSaving": 0.0,
+     "avg": 85.0,
+     "pct": 6.25,
+     "faster": 0.0,
+     "slower": 4000.0,
+     "same": 0.0
+    },
+    {
+     "links": [
+      1,
+      4
+     ],
+     "cutOffTrips": 0.0,
+     "maxSaving": 0.0,
+     "avg": 85.0,
+     "pct": 6.25,
+     "faster": 0.0,
+     "slower": 4000.0,
+     "same": 0.0
+    },
+    {
+     "links": [
+      2,
+      3
+     ],
+     "cutOffTrips": 0.0,
+     "maxSaving": 0.0,
+     "avg": 85.0,
+     "pct": 6.25,
+     "faster": 0.0,
+     "slower": 4000.0,
+     "same": 0.0
+    },
+    {
+     "links": [
+      2,
+      5
+     ],
+     "cutOffTrips": 0.0,
+     "maxSaving": 0.0,
+     "avg": 85.0,
+     "pct": 6.25,
+     "faster": 0.0,
+     "slower": 4000.0,
+     "same": 0.0
+    }
+   ],
+   "maxSaving": 0.0
+  }
+ }
+}

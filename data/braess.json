@@ -1,0 +1,13 @@
+{
+ "id": "braess", "name": "Textbook Braess network", "timeUnit": "min",
+ "source": "Standard four-node teaching example of Braess's paradox (Braess 1968): 4000 drivers, two roads taking flow/100 minutes, two taking 45 minutes, one free shortcut",
+ "nodes": [{"id":1,"x":0,"y":1,"label":"Start"},{"id":2,"x":1,"y":2,"label":"A"},{"id":3,"x":1,"y":0,"label":"B"},{"id":4,"x":2,"y":1,"label":"End"}],
+ "links": [
+  {"id":1,"from":1,"to":2,"a":0,"b":0.01,"power":1},
+  {"id":2,"from":1,"to":3,"a":45,"b":0,"power":1},
+  {"id":3,"from":2,"to":3,"a":0,"b":0,"power":1},
+  {"id":4,"from":2,"to":4,"a":45,"b":0,"power":1},
+  {"id":5,"from":3,"to":4,"a":0,"b":0.01,"power":1}
+ ],
+ "demand": [[1,4,4000]]
+}

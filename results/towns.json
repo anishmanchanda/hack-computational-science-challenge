@@ -1,0 +1,4397 @@
+{
+ "seeds": 300,
+ "connected": 288,
+ "withHelpful": 16,
+ "closuresTested": 21027,
+ "helpfulClosures": 49,
+ "maxSaving": 9.926619526368086e-10,
+ "bestSeed": 70,
+ "bestPct": -1.7292622453590534,
+ "helpsBelowPct": -0.01,
+ "towns": [
+  {
+   "seed": 0,
+   "connected": false
+  },
+  {
+   "seed": 1,
+   "connected": true,
+   "links": 48,
+   "trips": 20662.0,
+   "avg": 7.5023703909413255,
+   "bestPct": 0.0,
+   "bestLinks": [
+    29
+   ],
+   "worstPct": 637.3409755442104,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 2.2937030053071794e-10
+  },
+  {
+   "seed": 2,
+   "connected": true,
+   "links": 46,
+   "trips": 12978.0,
+   "avg": 6.937676055979247,
+   "bestPct": 0.16733443303400541,
+   "bestLinks": [
+    22
+   ],
+   "worstPct": 203.17057196162108,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 6.509468519766415e-10
+  },
+  {
+   "seed": 3,
+   "connected": true,
+   "links": 54,
+   "trips": 15680.0,
+   "avg": 7.853183755429618,
+   "bestPct": 0.0,
+   "bestLinks": [
+    41
+   ],
+   "worstPct": 93.6356923010401,
+   "helpful": 0,
+   "tested": 81,
+   "maxSaving": 8.736087409033644e-10
+  },
+  {
+   "seed": 4,
+   "connected": true,
+   "links": 50,
+   "trips": 10826.0,
+   "avg": 8.453777753827076,
+   "bestPct": 0.19560782531140575,
+   "bestLinks": [
+    9
+   ],
+   "worstPct": 188.17556878403948,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 2.4722979219404806e-10
+  },
+  {
+   "seed": 5,
+   "connected": true,
+   "links": 56,
+   "trips": 14260.0,
+   "avg": 8.41161495268542,
+   "bestPct": 0.0,
+   "bestLinks": [
+    47
+   ],
+   "worstPct": 51.02479908579674,
+   "helpful": 0,
+   "tested": 84,
+   "maxSaving": 2.998774562001927e-10
+  },
+  {
+   "seed": 6,
+   "connected": true,
+   "links": 44,
+   "trips": 10684.0,
+   "avg": 9.375679641847297,
+   "bestPct": 0.0,
+   "bestLinks": [
+    25
+   ],
+   "worstPct": 402.78808583748395,
+   "helpful": 0,
+   "tested": 66,
+   "maxSaving": 1.6160939253495599e-10
+  },
+  {
+   "seed": 7,
+   "connected": true,
+   "links": 46,
+   "trips": 11942.0,
+   "avg": 7.3219863855754035,
+   "bestPct": 0.0,
+   "bestLinks": [
+    7
+   ],
+   "worstPct": 175.99728342621535,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 1.9464252432044304e-10
+  },
+  {
+   "seed": 8,
+   "connected": true,
+   "links": 46,
+   "trips": 12806.0,
+   "avg": 7.675472046933759,
+   "bestPct": 0.0,
+   "bestLinks": [
+    5
+   ],
+   "worstPct": 445.7279285617193,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 6.28130436552965e-10
+  },
+  {
+   "seed": 9,
+   "connected": true,
+   "links": 46,
+   "trips": 10332.0,
+   "avg": 8.69012466414647,
+   "bestPct": 0.0,
+   "bestLinks": [
+    11
+   ],
+   "worstPct": 99.77517845076002,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 7.462297446636512e-10
+  },
+  {
+   "seed": 10,
+   "connected": true,
+   "links": 48,
+   "trips": 12870.0,
+   "avg": 6.4541783019067145,
+   "bestPct": 0.544239832719029,
+   "bestLinks": [
+    26
+   ],
+   "worstPct": 56.21404022933678,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 5.012665837966779e-10
+  },
+  {
+   "seed": 11,
+   "connected": true,
+   "links": 46,
+   "trips": 11204.0,
+   "avg": 12.412579071518918,
+   "bestPct": 0.0,
+   "bestLinks": [
+    7
+   ],
+   "worstPct": 855.0365280395467,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 9.592753258402809e-10
+  },
+  {
+   "seed": 12,
+   "connected": true,
+   "links": 50,
+   "trips": 13622.0,
+   "avg": 10.924027076480627,
+   "bestPct": 0.0,
+   "bestLinks": [
+    9
+   ],
+   "worstPct": 182.39577891212684,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 4.781242068929714e-10
+  },
+  {
+   "seed": 13,
+   "connected": true,
+   "links": 42,
+   "trips": 7232.0,
+   "avg": 9.00184049147627,
+   "bestPct": 0.26287426443658557,
+   "bestLinks": [
+    15
+   ],
+   "worstPct": 60.57774761618124,
+   "helpful": 0,
+   "tested": 63,
+   "maxSaving": 6.746994074546819e-10
+  },
+  {
+   "seed": 14,
+   "connected": true,
+   "links": 56,
+   "trips": 21160.0,
+   "avg": 5.908528909139136,
+   "bestPct": -1.1102230246251565e-14,
+   "bestLinks": [
+    47
+   ],
+   "worstPct": 112.48219090438477,
+   "helpful": 0,
+   "tested": 84,
+   "maxSaving": 4.161968547577999e-10
+  },
+  {
+   "seed": 15,
+   "connected": true,
+   "links": 44,
+   "trips": 10570.0,
+   "avg": 10.095153248184216,
+   "bestPct": 0.11147257291572732,
+   "bestLinks": [
+    13
+   ],
+   "worstPct": 225.0613979622193,
+   "helpful": 0,
+   "tested": 66,
+   "maxSaving": 2.4370905293835676e-10
+  },
+  {
+   "seed": 16,
+   "connected": true,
+   "links": 48,
+   "trips": 10716.0,
+   "avg": 9.9749193079937,
+   "bestPct": 0.02742518290461682,
+   "bestLinks": [
+    45
+   ],
+   "worstPct": 247.8920316097433,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 3.214069010937237e-10
+  },
+  {
+   "seed": 17,
+   "connected": true,
+   "links": 46,
+   "trips": 10966.0,
+   "avg": 8.615190420942453,
+   "bestPct": 0.0,
+   "bestLinks": [
+    9
+   ],
+   "worstPct": 58.08014581545267,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 6.017977227656957e-10
+  },
+  {
+   "seed": 18,
+   "connected": true,
+   "links": 52,
+   "trips": 16808.0,
+   "avg": 6.623534842610578,
+   "bestPct": 0.0,
+   "bestLinks": [
+    9
+   ],
+   "worstPct": 338.3222949320044,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 1.758220236069974e-10
+  },
+  {
+   "seed": 19,
+   "connected": true,
+   "links": 52,
+   "trips": 11976.0,
+   "avg": 8.229057253123685,
+   "bestPct": 2.220446049250313e-14,
+   "bestLinks": [
+    43
+   ],
+   "worstPct": 185.27259753019726,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 3.0757973945583217e-10
+  },
+  {
+   "seed": 20,
+   "connected": true,
+   "links": 52,
+   "trips": 11434.0,
+   "avg": 7.886422418353763,
+   "bestPct": 0.0,
+   "bestLinks": [
+    25
+   ],
+   "worstPct": 24.841751022583125,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 4.1952574747483595e-10
+  },
+  {
+   "seed": 21,
+   "connected": true,
+   "links": 54,
+   "trips": 16966.0,
+   "avg": 7.043523314509352,
+   "bestPct": 0.014291977404168321,
+   "bestLinks": [
+    43
+   ],
+   "worstPct": 79.15002423496091,
+   "helpful": 0,
+   "tested": 81,
+   "maxSaving": 7.305462901285864e-10
+  },
+  {
+   "seed": 22,
+   "connected": true,
+   "links": 54,
+   "trips": 17224.0,
+   "avg": 6.290194243552277,
+   "bestPct": 0.0,
+   "bestLinks": [
+    9
+   ],
+   "worstPct": 66.66536319775938,
+   "helpful": 0,
+   "tested": 81,
+   "maxSaving": 5.379785505965629e-10
+  },
+  {
+   "seed": 23,
+   "connected": true,
+   "links": 48,
+   "trips": 11208.0,
+   "avg": 7.321159901423038,
+   "bestPct": 0.5185762675339101,
+   "bestLinks": [
+    13
+   ],
+   "worstPct": 364.4771583935224,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 4.975575507160102e-10
+  },
+  {
+   "seed": 24,
+   "connected": true,
+   "links": 50,
+   "trips": 14478.0,
+   "avg": 6.634777838178757,
+   "bestPct": 5.046629780736112e-10,
+   "bestLinks": [
+    15
+   ],
+   "worstPct": 349.12346682604516,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 6.419682563318929e-10
+  },
+  {
+   "seed": 25,
+   "connected": true,
+   "links": 54,
+   "trips": 18366.0,
+   "avg": 6.804373502541689,
+   "bestPct": -6.157296894571118e-11,
+   "bestLinks": [
+    5
+   ],
+   "worstPct": 166.7140674110148,
+   "helpful": 0,
+   "tested": 81,
+   "maxSaving": 3.50198092746723e-10
+  },
+  {
+   "seed": 26,
+   "connected": true,
+   "links": 50,
+   "trips": 13932.0,
+   "avg": 7.156318732864239,
+   "bestPct": 0.034693718653744376,
+   "bestLinks": [
+    49
+   ],
+   "worstPct": 104.43686191622751,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 2.1505019986989282e-10
+  },
+  {
+   "seed": 27,
+   "connected": true,
+   "links": 42,
+   "trips": 9318.0,
+   "avg": 7.84121257800206,
+   "bestPct": 0.0,
+   "bestLinks": [
+    25
+   ],
+   "worstPct": 171.35165679383292,
+   "helpful": 0,
+   "tested": 63,
+   "maxSaving": 9.445351167869376e-10
+  },
+  {
+   "seed": 28,
+   "connected": true,
+   "links": 52,
+   "trips": 12428.0,
+   "avg": 7.339072886993216,
+   "bestPct": 0.2565809490624904,
+   "bestLinks": [
+    45
+   ],
+   "worstPct": 83.00982704049056,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 5.134737079970364e-10
+  },
+  {
+   "seed": 29,
+   "connected": true,
+   "links": 46,
+   "trips": 12076.0,
+   "avg": 8.932040037870765,
+   "bestPct": 0.07150096716701526,
+   "bestLinks": [
+    7
+   ],
+   "worstPct": 210.9156651279793,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 3.6003022785280336e-10
+  },
+  {
+   "seed": 30,
+   "connected": true,
+   "links": 54,
+   "trips": 13428.0,
+   "avg": 8.144764258596338,
+   "bestPct": -0.4177576511964043,
+   "bestLinks": [
+    29,
+    30
+   ],
+   "worstPct": 52.24959099078432,
+   "helpful": 3,
+   "tested": 81,
+   "maxSaving": 3.737525844371703e-10
+  },
+  {
+   "seed": 31,
+   "connected": true,
+   "links": 50,
+   "trips": 19718.0,
+   "avg": 6.079103485158541,
+   "bestPct": 1.723066134218243e-10,
+   "bestLinks": [
+    11
+   ],
+   "worstPct": 74.5167498495501,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 8.572680343377215e-10
+  },
+  {
+   "seed": 32,
+   "connected": true,
+   "links": 48,
+   "trips": 12934.0,
+   "avg": 7.037951696217705,
+   "bestPct": 0.06593539940684678,
+   "bestLinks": [
+    31
+   ],
+   "worstPct": 2652.8520337108707,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 8.76429595564332e-10
+  },
+  {
+   "seed": 33,
+   "connected": true,
+   "links": 46,
+   "trips": 14922.0,
+   "avg": 5.606601817631932,
+   "bestPct": 0.17613567457035462,
+   "bestLinks": [
+    38
+   ],
+   "worstPct": 81.38234634055583,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 4.583355917020526e-10
+  },
+  {
+   "seed": 34,
+   "connected": true,
+   "links": 46,
+   "trips": 8296.0,
+   "avg": 9.221730666262754,
+   "bestPct": 0.0,
+   "bestLinks": [
+    5
+   ],
+   "worstPct": 112.72470147802251,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 2.2229151852570794e-10
+  },
+  {
+   "seed": 35,
+   "connected": true,
+   "links": 58,
+   "trips": 19358.0,
+   "avg": 6.158803135651555,
+   "bestPct": 0.0,
+   "bestLinks": [
+    11
+   ],
+   "worstPct": 182.38234686200298,
+   "helpful": 0,
+   "tested": 87,
+   "maxSaving": 6.085159043323074e-10
+  },
+  {
+   "seed": 36,
+   "connected": true,
+   "links": 58,
+   "trips": 15114.0,
+   "avg": 6.96105579382335,
+   "bestPct": 2.220446049250313e-14,
+   "bestLinks": [
+    5
+   ],
+   "worstPct": 25.22215125277181,
+   "helpful": 0,
+   "tested": 87,
+   "maxSaving": 8.065033085813411e-10
+  },
+  {
+   "seed": 37,
+   "connected": true,
+   "links": 46,
+   "trips": 17096.0,
+   "avg": 6.301919608000482,
+   "bestPct": 0.0,
+   "bestLinks": [
+    23
+   ],
+   "worstPct": 356.259884196088,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 1.886180100996171e-10
+  },
+  {
+   "seed": 38,
+   "connected": true,
+   "links": 52,
+   "trips": 16788.0,
+   "avg": 6.707934044264105,
+   "bestPct": 0.0,
+   "bestLinks": [
+    5
+   ],
+   "worstPct": 61.88377102111144,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 2.345945659953941e-10
+  },
+  {
+   "seed": 39,
+   "connected": true,
+   "links": 50,
+   "trips": 11330.0,
+   "avg": 7.794209894982652,
+   "bestPct": 0.16584079132573315,
+   "bestLinks": [
+    16
+   ],
+   "worstPct": 47.02363373637046,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 1.390265680356606e-10
+  },
+  {
+   "seed": 40,
+   "connected": true,
+   "links": 48,
+   "trips": 10482.0,
+   "avg": 8.966095688982092,
+   "bestPct": 0.09770974176188663,
+   "bestLinks": [
+    5
+   ],
+   "worstPct": 93.53079793803063,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 2.909033014475426e-10
+  },
+  {
+   "seed": 41,
+   "connected": false
+  },
+  {
+   "seed": 42,
+   "connected": true,
+   "links": 54,
+   "trips": 17948.0,
+   "avg": 6.796688818182682,
+   "bestPct": 0.05024594882292455,
+   "bestLinks": [
+    51
+   ],
+   "worstPct": 402.0315416114742,
+   "helpful": 0,
+   "tested": 81,
+   "maxSaving": 9.703455816634232e-10
+  },
+  {
+   "seed": 43,
+   "connected": true,
+   "links": 38,
+   "trips": 7168.0,
+   "avg": 11.856284637158845,
+   "bestPct": 0.4170399464012542,
+   "bestLinks": [
+    38
+   ],
+   "worstPct": 359.2447723889131,
+   "helpful": 0,
+   "tested": 57,
+   "maxSaving": 8.010232477317913e-10
+  },
+  {
+   "seed": 44,
+   "connected": true,
+   "links": 52,
+   "trips": 15434.0,
+   "avg": 6.604937727112046,
+   "bestPct": 0.0,
+   "bestLinks": [
+    39
+   ],
+   "worstPct": 68.27662051749064,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 9.171081671865977e-10
+  },
+  {
+   "seed": 45,
+   "connected": true,
+   "links": 52,
+   "trips": 17074.0,
+   "avg": 5.798554366694228,
+   "bestPct": 0.055169794586329424,
+   "bestLinks": [
+    34
+   ],
+   "worstPct": 44.92371056179918,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 3.50233619883511e-10
+  },
+  {
+   "seed": 46,
+   "connected": true,
+   "links": 50,
+   "trips": 13740.0,
+   "avg": 6.808098929729268,
+   "bestPct": 0.4801060787406941,
+   "bestLinks": [
+    10
+   ],
+   "worstPct": 89.33226797837419,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 7.280469560555503e-10
+  },
+  {
+   "seed": 47,
+   "connected": true,
+   "links": 44,
+   "trips": 11594.0,
+   "avg": 8.463766448841547,
+   "bestPct": 0.10253549389926953,
+   "bestLinks": [
+    15
+   ],
+   "worstPct": 126.16008175101668,
+   "helpful": 0,
+   "tested": 66,
+   "maxSaving": 4.030198397231288e-10
+  },
+  {
+   "seed": 48,
+   "connected": true,
+   "links": 44,
+   "trips": 12612.0,
+   "avg": 6.588585505157345,
+   "bestPct": 0.0,
+   "bestLinks": [
+    17
+   ],
+   "worstPct": 1372.1772468023464,
+   "helpful": 0,
+   "tested": 66,
+   "maxSaving": 2.0040147319377866e-10
+  },
+  {
+   "seed": 49,
+   "connected": true,
+   "links": 48,
+   "trips": 13486.0,
+   "avg": 7.8163953439310765,
+   "bestPct": -8.881784197001252e-14,
+   "bestLinks": [
+    27
+   ],
+   "worstPct": 1077.3964034349963,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 7.936158397114923e-10
+  },
+  {
+   "seed": 50,
+   "connected": true,
+   "links": 42,
+   "trips": 9354.0,
+   "avg": 7.84737275354371,
+   "bestPct": 0.0485578997925451,
+   "bestLinks": [
+    8
+   ],
+   "worstPct": 293.33491957419625,
+   "helpful": 0,
+   "tested": 63,
+   "maxSaving": 2.857696301816759e-10
+  },
+  {
+   "seed": 51,
+   "connected": true,
+   "links": 44,
+   "trips": 11560.0,
+   "avg": 11.185610936985578,
+   "bestPct": 0.015259243700316283,
+   "bestLinks": [
+    11
+   ],
+   "worstPct": 525.9590978573813,
+   "helpful": 0,
+   "tested": 66,
+   "maxSaving": 2.766569195955526e-10
+  },
+  {
+   "seed": 52,
+   "connected": true,
+   "links": 48,
+   "trips": 12714.0,
+   "avg": 7.075526956740782,
+   "bestPct": 0.0,
+   "bestLinks": [
+    13
+   ],
+   "worstPct": 190.1411060799398,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 2.2862067794449104e-10
+  },
+  {
+   "seed": 53,
+   "connected": true,
+   "links": 46,
+   "trips": 13958.0,
+   "avg": 7.205749827471613,
+   "bestPct": -0.16787533535322918,
+   "bestLinks": [
+    35,
+    36
+   ],
+   "worstPct": 1556.0421528950023,
+   "helpful": 3,
+   "tested": 69,
+   "maxSaving": 3.7843506106582936e-11
+  },
+  {
+   "seed": 54,
+   "connected": true,
+   "links": 46,
+   "trips": 13222.0,
+   "avg": 7.155737116296373,
+   "bestPct": 0.0,
+   "bestLinks": [
+    39
+   ],
+   "worstPct": 327.5679920775706,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 8.547758056920429e-10
+  },
+  {
+   "seed": 55,
+   "connected": true,
+   "links": 44,
+   "trips": 10208.0,
+   "avg": 7.714213163172491,
+   "bestPct": 0.23467060557513797,
+   "bestLinks": [
+    36
+   ],
+   "worstPct": 67.92049269120739,
+   "helpful": 0,
+   "tested": 66,
+   "maxSaving": 6.942553198996393e-10
+  },
+  {
+   "seed": 56,
+   "connected": true,
+   "links": 50,
+   "trips": 13272.0,
+   "avg": 6.708196104830143,
+   "bestPct": 0.15049230752059994,
+   "bestLinks": [
+    1
+   ],
+   "worstPct": 103.8390813962689,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 6.234692762063787e-10
+  },
+  {
+   "seed": 57,
+   "connected": true,
+   "links": 48,
+   "trips": 13474.0,
+   "avg": 6.836982666541979,
+   "bestPct": 0.06309554873171752,
+   "bestLinks": [
+    5
+   ],
+   "worstPct": 204.0929778610053,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 4.965414746038732e-10
+  },
+  {
+   "seed": 58,
+   "connected": true,
+   "links": 48,
+   "trips": 13428.0,
+   "avg": 6.8042143524523615,
+   "bestPct": 0.04859675679271813,
+   "bestLinks": [
+    9
+   ],
+   "worstPct": 562.6067613257512,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 3.3808333910201327e-10
+  },
+  {
+   "seed": 59,
+   "connected": true,
+   "links": 40,
+   "trips": 7528.0,
+   "avg": 8.657837869544483,
+   "bestPct": 0.09184309791177014,
+   "bestLinks": [
+    21
+   ],
+   "worstPct": 18.91619053303295,
+   "helpful": 0,
+   "tested": 60,
+   "maxSaving": 7.057820994305075e-11
+  },
+  {
+   "seed": 60,
+   "connected": true,
+   "links": 48,
+   "trips": 14982.0,
+   "avg": 6.787240756502318,
+   "bestPct": -0.41158946550963194,
+   "bestLinks": [
+    23,
+    24
+   ],
+   "worstPct": 204.44013869367032,
+   "helpful": 3,
+   "tested": 72,
+   "maxSaving": 5.441904704639455e-10
+  },
+  {
+   "seed": 61,
+   "connected": true,
+   "links": 48,
+   "trips": 13076.0,
+   "avg": 7.175097828837749,
+   "bestPct": 0.013553602958693567,
+   "bestLinks": [
+    1
+   ],
+   "worstPct": 49.72445202479761,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 8.736762424632616e-10
+  },
+  {
+   "seed": 62,
+   "connected": true,
+   "links": 52,
+   "trips": 12700.0,
+   "avg": 6.951956122584919,
+   "bestPct": 0.05792045852912597,
+   "bestLinks": [
+    5
+   ],
+   "worstPct": 100.30346093283273,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 9.321183824795298e-10
+  },
+  {
+   "seed": 63,
+   "connected": true,
+   "links": 42,
+   "trips": 8966.0,
+   "avg": 10.185652199141485,
+   "bestPct": 0.11270194138155443,
+   "bestLinks": [
+    27
+   ],
+   "worstPct": 545.6106544823527,
+   "helpful": 0,
+   "tested": 63,
+   "maxSaving": 3.887237198796356e-10
+  },
+  {
+   "seed": 64,
+   "connected": true,
+   "links": 50,
+   "trips": 10586.0,
+   "avg": 9.980606086151772,
+   "bestPct": 0.2338625528246041,
+   "bestLinks": [
+    31
+   ],
+   "worstPct": 101.13902694835231,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 6.870113367085651e-10
+  },
+  {
+   "seed": 65,
+   "connected": true,
+   "links": 52,
+   "trips": 12494.0,
+   "avg": 7.791019370657543,
+   "bestPct": 0.0,
+   "bestLinks": [
+    25
+   ],
+   "worstPct": 480.89407963150484,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 2.5268676040468563e-10
+  },
+  {
+   "seed": 66,
+   "connected": true,
+   "links": 54,
+   "trips": 14594.0,
+   "avg": 6.283136459586642,
+   "bestPct": 0.0,
+   "bestLinks": [
+    21
+   ],
+   "worstPct": 100.97404651449109,
+   "helpful": 0,
+   "tested": 81,
+   "maxSaving": 6.28316954021102e-10
+  },
+  {
+   "seed": 67,
+   "connected": true,
+   "links": 42,
+   "trips": 9346.0,
+   "avg": 8.331308572198266,
+   "bestPct": 0.03315986860539244,
+   "bestLinks": [
+    3
+   ],
+   "worstPct": 312.7246675433426,
+   "helpful": 0,
+   "tested": 63,
+   "maxSaving": 7.463079043645848e-10
+  },
+  {
+   "seed": 68,
+   "connected": true,
+   "links": 50,
+   "trips": 14306.0,
+   "avg": 6.390279305771324,
+   "bestPct": 0.025492427325612965,
+   "bestLinks": [
+    21
+   ],
+   "worstPct": 64.92502644968519,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 2.6619240145464573e-10
+  },
+  {
+   "seed": 69,
+   "connected": true,
+   "links": 50,
+   "trips": 13118.0,
+   "avg": 7.012783092031643,
+   "bestPct": 0.2458136340572903,
+   "bestLinks": [
+    18
+   ],
+   "worstPct": 143.33586153621587,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 5.429257043942926e-10
+  },
+  {
+   "seed": 70,
+   "connected": true,
+   "links": 54,
+   "trips": 17084.0,
+   "avg": 8.172364754077105,
+   "bestPct": -1.7292622453590534,
+   "bestLinks": [
+    11,
+    12
+   ],
+   "worstPct": 1675.2308599626163,
+   "helpful": 3,
+   "tested": 81,
+   "maxSaving": 6.983178479913477e-10
+  },
+  {
+   "seed": 71,
+   "connected": true,
+   "links": 44,
+   "trips": 13026.0,
+   "avg": 41.77246623124197,
+   "bestPct": 0.0,
+   "bestLinks": [
+    13
+   ],
+   "worstPct": 453.7070464193748,
+   "helpful": 0,
+   "tested": 66,
+   "maxSaving": 2.326476788994114e-10
+  },
+  {
+   "seed": 72,
+   "connected": true,
+   "links": 48,
+   "trips": 13444.0,
+   "avg": 9.887310963799976,
+   "bestPct": 0.0,
+   "bestLinks": [
+    11
+   ],
+   "worstPct": 899.9415585993441,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 7.095266596479632e-10
+  },
+  {
+   "seed": 73,
+   "connected": true,
+   "links": 50,
+   "trips": 12434.0,
+   "avg": 7.577984921710638,
+   "bestPct": 0.27577296144749575,
+   "bestLinks": [
+    17
+   ],
+   "worstPct": 31.097636013793007,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 7.924825240479549e-10
+  },
+  {
+   "seed": 74,
+   "connected": true,
+   "links": 50,
+   "trips": 12136.0,
+   "avg": 7.186076361006711,
+   "bestPct": 0.05780671566941731,
+   "bestLinks": [
+    41
+   ],
+   "worstPct": 68.11687984627292,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 2.339035631848674e-10
+  },
+  {
+   "seed": 75,
+   "connected": true,
+   "links": 50,
+   "trips": 18860.0,
+   "avg": 5.667350790870986,
+   "bestPct": -0.6994363875668208,
+   "bestLinks": [
+    7,
+    8
+   ],
+   "worstPct": 52.2707913756308,
+   "helpful": 3,
+   "tested": 75,
+   "maxSaving": 2.1542767569826538e-10
+  },
+  {
+   "seed": 76,
+   "connected": true,
+   "links": 46,
+   "trips": 11006.0,
+   "avg": 7.233568125112982,
+   "bestPct": 0.18470473182585767,
+   "bestLinks": [
+    27
+   ],
+   "worstPct": 233.28419889126076,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 6.801936791589469e-10
+  },
+  {
+   "seed": 77,
+   "connected": true,
+   "links": 54,
+   "trips": 15944.0,
+   "avg": 6.381283859365799,
+   "bestPct": 0.0,
+   "bestLinks": [
+    13
+   ],
+   "worstPct": 51.5356521684444,
+   "helpful": 0,
+   "tested": 81,
+   "maxSaving": 1.709565822238801e-10
+  },
+  {
+   "seed": 78,
+   "connected": true,
+   "links": 48,
+   "trips": 14868.0,
+   "avg": 6.8472497797137395,
+   "bestPct": -0.029400630278964,
+   "bestLinks": [
+    13,
+    14
+   ],
+   "worstPct": 114.29628765413268,
+   "helpful": 3,
+   "tested": 72,
+   "maxSaving": 3.7917757822469866e-10
+  },
+  {
+   "seed": 79,
+   "connected": true,
+   "links": 48,
+   "trips": 14192.0,
+   "avg": 6.813184247246895,
+   "bestPct": 0.026146791237868783,
+   "bestLinks": [
+    31
+   ],
+   "worstPct": 77.06650450954808,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 2.1107560144173476e-10
+  },
+  {
+   "seed": 80,
+   "connected": true,
+   "links": 48,
+   "trips": 12612.0,
+   "avg": 6.838561074086464,
+   "bestPct": 2.220446049250313e-14,
+   "bestLinks": [
+    5
+   ],
+   "worstPct": 55.59557822012562,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 4.1258196858962037e-10
+  },
+  {
+   "seed": 81,
+   "connected": true,
+   "links": 54,
+   "trips": 17250.0,
+   "avg": 5.959223553535581,
+   "bestPct": 0.0,
+   "bestLinks": [
+    15
+   ],
+   "worstPct": 227.50514999285073,
+   "helpful": 0,
+   "tested": 81,
+   "maxSaving": 3.2292657436983063e-10
+  },
+  {
+   "seed": 82,
+   "connected": true,
+   "links": 54,
+   "trips": 13130.0,
+   "avg": 6.898051110336333,
+   "bestPct": 0.054611016294781045,
+   "bestLinks": [
+    45
+   ],
+   "worstPct": 121.3128875297751,
+   "helpful": 0,
+   "tested": 81,
+   "maxSaving": 2.3110224844913319e-10
+  },
+  {
+   "seed": 83,
+   "connected": true,
+   "links": 42,
+   "trips": 10010.0,
+   "avg": 12.490654693508286,
+   "bestPct": 0.013382044128262827,
+   "bestLinks": [
+    39
+   ],
+   "worstPct": 203.38112917536066,
+   "helpful": 0,
+   "tested": 63,
+   "maxSaving": 3.204831955372356e-10
+  },
+  {
+   "seed": 84,
+   "connected": true,
+   "links": 52,
+   "trips": 15830.0,
+   "avg": 9.179014058522156,
+   "bestPct": 0.0,
+   "bestLinks": [
+    27
+   ],
+   "worstPct": 1008.5475319694373,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 6.284341935725024e-10
+  },
+  {
+   "seed": 85,
+   "connected": true,
+   "links": 54,
+   "trips": 12618.0,
+   "avg": 8.24528271084287,
+   "bestPct": -0.8558017972930099,
+   "bestLinks": [
+    43,
+    44
+   ],
+   "worstPct": 168.06208103046902,
+   "helpful": 3,
+   "tested": 81,
+   "maxSaving": 9.612186602225847e-10
+  },
+  {
+   "seed": 86,
+   "connected": true,
+   "links": 48,
+   "trips": 10740.0,
+   "avg": 7.881500377535322,
+   "bestPct": 0.16263485700240832,
+   "bestLinks": [
+    10
+   ],
+   "worstPct": 118.21762778554645,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 2.340954097235226e-10
+  },
+  {
+   "seed": 87,
+   "connected": true,
+   "links": 44,
+   "trips": 11634.0,
+   "avg": 7.476436246315421,
+   "bestPct": 0.21123958798046072,
+   "bestLinks": [
+    29
+   ],
+   "worstPct": 74.91606945037974,
+   "helpful": 0,
+   "tested": 66,
+   "maxSaving": 4.0618886032461887e-10
+  },
+  {
+   "seed": 88,
+   "connected": true,
+   "links": 48,
+   "trips": 10432.0,
+   "avg": 8.273152085838564,
+   "bestPct": 0.1177669288248584,
+   "bestLinks": [
+    14
+   ],
+   "worstPct": 415.90502799440605,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 2.5135094006145664e-10
+  },
+  {
+   "seed": 89,
+   "connected": true,
+   "links": 50,
+   "trips": 13878.0,
+   "avg": 16.568379547633544,
+   "bestPct": 0.0,
+   "bestLinks": [
+    5
+   ],
+   "worstPct": 1017.0883445483743,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 1.3439382939850475e-10
+  },
+  {
+   "seed": 90,
+   "connected": true,
+   "links": 52,
+   "trips": 15176.0,
+   "avg": 12.896734081649244,
+   "bestPct": -1.1102230246251565e-14,
+   "bestLinks": [
+    37
+   ],
+   "worstPct": 1365.76594329191,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 4.2746961526063387e-10
+  },
+  {
+   "seed": 91,
+   "connected": true,
+   "links": 44,
+   "trips": 13356.0,
+   "avg": 6.173754974577325,
+   "bestPct": 0.3622262533277576,
+   "bestLinks": [
+    37
+   ],
+   "worstPct": 615.8761714436833,
+   "helpful": 0,
+   "tested": 66,
+   "maxSaving": 4.540172682254706e-10
+  },
+  {
+   "seed": 92,
+   "connected": true,
+   "links": 44,
+   "trips": 10658.0,
+   "avg": 8.969550688864734,
+   "bestPct": 0.05148473204543702,
+   "bestLinks": [
+    17
+   ],
+   "worstPct": 170.29352843104405,
+   "helpful": 0,
+   "tested": 66,
+   "maxSaving": 2.956923594865657e-10
+  },
+  {
+   "seed": 93,
+   "connected": true,
+   "links": 50,
+   "trips": 10214.0,
+   "avg": 8.611399597398531,
+   "bestPct": 0.09921196162991919,
+   "bestLinks": [
+    38
+   ],
+   "worstPct": 99.34422331338962,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 2.815081501239547e-10
+  },
+  {
+   "seed": 94,
+   "connected": true,
+   "links": 52,
+   "trips": 12746.0,
+   "avg": 7.836596491150037,
+   "bestPct": 0.0,
+   "bestLinks": [
+    23
+   ],
+   "worstPct": 86.36614875062259,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 4.905587047687732e-11
+  },
+  {
+   "seed": 95,
+   "connected": true,
+   "links": 50,
+   "trips": 14972.0,
+   "avg": 7.414809121198751,
+   "bestPct": -0.12269949968108929,
+   "bestLinks": [
+    25,
+    26
+   ],
+   "worstPct": 187.5602481207903,
+   "helpful": 3,
+   "tested": 75,
+   "maxSaving": 4.755733584715927e-10
+  },
+  {
+   "seed": 96,
+   "connected": true,
+   "links": 52,
+   "trips": 12858.0,
+   "avg": 9.083108485984182,
+   "bestPct": 0.0,
+   "bestLinks": [
+    43
+   ],
+   "worstPct": 389.7949789717062,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 6.929585794068771e-10
+  },
+  {
+   "seed": 97,
+   "connected": true,
+   "links": 46,
+   "trips": 13062.0,
+   "avg": 6.513989574431472,
+   "bestPct": -0.6463618054002751,
+   "bestLinks": [
+    37,
+    38
+   ],
+   "worstPct": 93.66398489507426,
+   "helpful": 3,
+   "tested": 69,
+   "maxSaving": 4.432560984923839e-10
+  },
+  {
+   "seed": 98,
+   "connected": true,
+   "links": 46,
+   "trips": 13494.0,
+   "avg": 7.426277302532841,
+   "bestPct": 0.0,
+   "bestLinks": [
+    5
+   ],
+   "worstPct": 1231.1528961860354,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 2.4423840727649804e-10
+  },
+  {
+   "seed": 99,
+   "connected": true,
+   "links": 54,
+   "trips": 15490.0,
+   "avg": 6.973188097707755,
+   "bestPct": 0.0,
+   "bestLinks": [
+    35
+   ],
+   "worstPct": 59.675775235483506,
+   "helpful": 0,
+   "tested": 81,
+   "maxSaving": 6.42847552967396e-10
+  },
+  {
+   "seed": 100,
+   "connected": true,
+   "links": 50,
+   "trips": 10528.0,
+   "avg": 8.150481839757875,
+   "bestPct": 0.1547872107340975,
+   "bestLinks": [
+    49
+   ],
+   "worstPct": 187.47636444400567,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 2.2292745427421323e-10
+  },
+  {
+   "seed": 101,
+   "connected": true,
+   "links": 46,
+   "trips": 9196.0,
+   "avg": 9.410363247518758,
+   "bestPct": 0.014629182580216948,
+   "bestLinks": [
+    23
+   ],
+   "worstPct": 213.00060938381264,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 5.464393382226262e-10
+  },
+  {
+   "seed": 102,
+   "connected": true,
+   "links": 52,
+   "trips": 19426.0,
+   "avg": 5.685359069587471,
+   "bestPct": 0.0,
+   "bestLinks": [
+    5
+   ],
+   "worstPct": 124.28578027131122,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 4.4075676441934775e-10
+  },
+  {
+   "seed": 103,
+   "connected": false
+  },
+  {
+   "seed": 104,
+   "connected": true,
+   "links": 46,
+   "trips": 12750.0,
+   "avg": 6.94193837523003,
+   "bestPct": 0.3333978216342848,
+   "bestLinks": [
+    11
+   ],
+   "worstPct": 100.10676575456503,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 2.5788793323044956e-10
+  },
+  {
+   "seed": 105,
+   "connected": true,
+   "links": 46,
+   "trips": 14724.0,
+   "avg": 6.373346699094944,
+   "bestPct": 0.30671869821046194,
+   "bestLinks": [
+    6
+   ],
+   "worstPct": 9249.218784114439,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 2.9761260122995736e-10
+  },
+  {
+   "seed": 106,
+   "connected": true,
+   "links": 52,
+   "trips": 13426.0,
+   "avg": 7.183370174704653,
+   "bestPct": 0.0,
+   "bestLinks": [
+    29
+   ],
+   "worstPct": 37.3284810295545,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 8.853646704665152e-10
+  },
+  {
+   "seed": 107,
+   "connected": true,
+   "links": 50,
+   "trips": 12774.0,
+   "avg": 7.223560661589042,
+   "bestPct": 0.11179305974009512,
+   "bestLinks": [
+    49
+   ],
+   "worstPct": 80.86045487961104,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 9.460539018846248e-10
+  },
+  {
+   "seed": 108,
+   "connected": true,
+   "links": 46,
+   "trips": 10862.0,
+   "avg": 8.952547842005691,
+   "bestPct": 0.0,
+   "bestLinks": [
+    5
+   ],
+   "worstPct": 95.62791311792289,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 6.557172582688509e-10
+  },
+  {
+   "seed": 109,
+   "connected": true,
+   "links": 50,
+   "trips": 11840.0,
+   "avg": 10.184246920953365,
+   "bestPct": 0.05687610266802423,
+   "bestLinks": [
+    42
+   ],
+   "worstPct": 184.41875799459163,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 1.539746108392137e-11
+  },
+  {
+   "seed": 110,
+   "connected": true,
+   "links": 48,
+   "trips": 15374.0,
+   "avg": 5.900748012995981,
+   "bestPct": 0.2351101017387558,
+   "bestLinks": [
+    3
+   ],
+   "worstPct": 176.34964489872095,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 2.7552715664569405e-10
+  },
+  {
+   "seed": 111,
+   "connected": true,
+   "links": 52,
+   "trips": 15286.0,
+   "avg": 6.996893669473407,
+   "bestPct": 0.1081658809885866,
+   "bestLinks": [
+    52
+   ],
+   "worstPct": 531.2301834866478,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 8.464517975426133e-10
+  },
+  {
+   "seed": 112,
+   "connected": true,
+   "links": 44,
+   "trips": 9772.0,
+   "avg": 8.026273835906535,
+   "bestPct": 0.6983759869707784,
+   "bestLinks": [
+    31
+   ],
+   "worstPct": 587.5823204462931,
+   "helpful": 0,
+   "tested": 66,
+   "maxSaving": 4.4501291540655075e-10
+  },
+  {
+   "seed": 113,
+   "connected": true,
+   "links": 44,
+   "trips": 8760.0,
+   "avg": 9.453026733647722,
+   "bestPct": 0.026991519366537098,
+   "bestLinks": [
+    13
+   ],
+   "worstPct": 361.77070925094387,
+   "helpful": 0,
+   "tested": 66,
+   "maxSaving": 7.673861546209082e-12
+  },
+  {
+   "seed": 114,
+   "connected": false
+  },
+  {
+   "seed": 115,
+   "connected": true,
+   "links": 46,
+   "trips": 13864.0,
+   "avg": 6.886683682063906,
+   "bestPct": 0.12767152234742785,
+   "bestLinks": [
+    7
+   ],
+   "worstPct": 109.49494387845719,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 3.573887852326152e-10
+  },
+  {
+   "seed": 116,
+   "connected": false
+  },
+  {
+   "seed": 117,
+   "connected": true,
+   "links": 56,
+   "trips": 17584.0,
+   "avg": 7.08028167274818,
+   "bestPct": 2.220446049250313e-14,
+   "bestLinks": [
+    29
+   ],
+   "worstPct": 88.38072296066007,
+   "helpful": 0,
+   "tested": 84,
+   "maxSaving": 3.5485925309330923e-10
+  },
+  {
+   "seed": 118,
+   "connected": true,
+   "links": 52,
+   "trips": 18440.0,
+   "avg": 8.612964564142212,
+   "bestPct": 0.0,
+   "bestLinks": [
+    9
+   ],
+   "worstPct": 275.9406477414889,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 8.783622718055994e-10
+  },
+  {
+   "seed": 119,
+   "connected": true,
+   "links": 56,
+   "trips": 13248.0,
+   "avg": 8.102690963623125,
+   "bestPct": 2.220446049250313e-14,
+   "bestLinks": [
+    31
+   ],
+   "worstPct": 568.498916865943,
+   "helpful": 0,
+   "tested": 84,
+   "maxSaving": 8.414247076871106e-10
+  },
+  {
+   "seed": 120,
+   "connected": true,
+   "links": 52,
+   "trips": 15438.0,
+   "avg": 6.261970066554549,
+   "bestPct": 0.0,
+   "bestLinks": [
+    27
+   ],
+   "worstPct": 63.982510246696144,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 4.972697809080273e-10
+  },
+  {
+   "seed": 121,
+   "connected": true,
+   "links": 48,
+   "trips": 13754.0,
+   "avg": 7.60379678871642,
+   "bestPct": 0.10924323510852485,
+   "bestLinks": [
+    37
+   ],
+   "worstPct": 198.5859018959126,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 2.856523906302755e-10
+  },
+  {
+   "seed": 122,
+   "connected": true,
+   "links": 46,
+   "trips": 13698.0,
+   "avg": 8.425079045923068,
+   "bestPct": 2.220446049250313e-14,
+   "bestLinks": [
+    21
+   ],
+   "worstPct": 131.5521213679879,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 4.6008352683202247e-10
+  },
+  {
+   "seed": 123,
+   "connected": true,
+   "links": 46,
+   "trips": 10998.0,
+   "avg": 8.751754646294495,
+   "bestPct": 0.0,
+   "bestLinks": [
+    25
+   ],
+   "worstPct": 974.1423284691374,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 7.781579824950313e-10
+  },
+  {
+   "seed": 124,
+   "connected": true,
+   "links": 48,
+   "trips": 12862.0,
+   "avg": 7.5941988578821285,
+   "bestPct": 0.0,
+   "bestLinks": [
+    43
+   ],
+   "worstPct": 268.95716337678516,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 8.701199760707823e-10
+  },
+  {
+   "seed": 125,
+   "connected": true,
+   "links": 46,
+   "trips": 11516.0,
+   "avg": 7.50668878845549,
+   "bestPct": 0.12997544878390332,
+   "bestLinks": [
+    35
+   ],
+   "worstPct": 85.5579479787514,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 3.4800251569322427e-10
+  },
+  {
+   "seed": 126,
+   "connected": true,
+   "links": 46,
+   "trips": 12266.0,
+   "avg": 7.376726411548607,
+   "bestPct": 0.22319270861719254,
+   "bestLinks": [
+    37
+   ],
+   "worstPct": 417.6868321358905,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 8.29771806820645e-11
+  },
+  {
+   "seed": 127,
+   "connected": true,
+   "links": 46,
+   "trips": 9632.0,
+   "avg": 8.046751546606902,
+   "bestPct": 0.0,
+   "bestLinks": [
+    37
+   ],
+   "worstPct": 45.12808391538707,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 2.9452351668624033e-10
+  },
+  {
+   "seed": 128,
+   "connected": true,
+   "links": 42,
+   "trips": 12192.0,
+   "avg": 7.085233766170599,
+   "bestPct": 0.18649974118638557,
+   "bestLinks": [
+    27
+   ],
+   "worstPct": 528.073965902741,
+   "helpful": 0,
+   "tested": 63,
+   "maxSaving": 5.373728129143274e-10
+  },
+  {
+   "seed": 129,
+   "connected": true,
+   "links": 54,
+   "trips": 17954.0,
+   "avg": 8.122012427869722,
+   "bestPct": 0.0,
+   "bestLinks": [
+    17
+   ],
+   "worstPct": 1031.7871520392303,
+   "helpful": 0,
+   "tested": 81,
+   "maxSaving": 2.0764900909853168e-10
+  },
+  {
+   "seed": 130,
+   "connected": true,
+   "links": 44,
+   "trips": 12838.0,
+   "avg": 6.045950098764841,
+   "bestPct": 0.5532880609712798,
+   "bestLinks": [
+    29
+   ],
+   "worstPct": 83.16741172180583,
+   "helpful": 0,
+   "tested": 66,
+   "maxSaving": 3.185096630886619e-10
+  },
+  {
+   "seed": 131,
+   "connected": true,
+   "links": 54,
+   "trips": 13866.0,
+   "avg": 7.861412248164705,
+   "bestPct": 0.12403440326691495,
+   "bestLinks": [
+    2
+   ],
+   "worstPct": 32.535484144734525,
+   "helpful": 0,
+   "tested": 81,
+   "maxSaving": 5.30363308826054e-10
+  },
+  {
+   "seed": 132,
+   "connected": true,
+   "links": 48,
+   "trips": 11414.0,
+   "avg": 7.972430016159798,
+   "bestPct": 0.5788389362509694,
+   "bestLinks": [
+    27
+   ],
+   "worstPct": 79.81439336373732,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 5.395541791131109e-10
+  },
+  {
+   "seed": 133,
+   "connected": true,
+   "links": 48,
+   "trips": 14550.0,
+   "avg": 6.923220375636818,
+   "bestPct": 0.0,
+   "bestLinks": [
+    11
+   ],
+   "worstPct": 273.45114265017816,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 3.9530334561277414e-10
+  },
+  {
+   "seed": 134,
+   "connected": true,
+   "links": 42,
+   "trips": 9292.0,
+   "avg": 9.300423955720946,
+   "bestPct": 0.06248923189327016,
+   "bestLinks": [
+    11
+   ],
+   "worstPct": 199.72708822613367,
+   "helpful": 0,
+   "tested": 63,
+   "maxSaving": 5.121307822264498e-10
+  },
+  {
+   "seed": 135,
+   "connected": true,
+   "links": 42,
+   "trips": 8152.0,
+   "avg": 9.207018814951972,
+   "bestPct": 0.09390842109151532,
+   "bestLinks": [
+    3
+   ],
+   "worstPct": 261.6923267605453,
+   "helpful": 0,
+   "tested": 63,
+   "maxSaving": 8.000213824743696e-10
+  },
+  {
+   "seed": 136,
+   "connected": true,
+   "links": 48,
+   "trips": 14244.0,
+   "avg": 6.640459810985009,
+   "bestPct": 0.6767219495174004,
+   "bestLinks": [
+    3
+   ],
+   "worstPct": 58.911731077956,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 2.461675308040867e-10
+  },
+  {
+   "seed": 137,
+   "connected": true,
+   "links": 46,
+   "trips": 16586.0,
+   "avg": 12.098536629713733,
+   "bestPct": -3.3306690738754696e-14,
+   "bestLinks": [
+    15
+   ],
+   "worstPct": 419.00257151620445,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 9.051781546531856e-10
+  },
+  {
+   "seed": 138,
+   "connected": true,
+   "links": 50,
+   "trips": 10680.0,
+   "avg": 7.596655344881455,
+   "bestPct": 0.29395434796213316,
+   "bestLinks": [
+    45
+   ],
+   "worstPct": 63.411350910246526,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 5.111076006869553e-10
+  },
+  {
+   "seed": 139,
+   "connected": true,
+   "links": 46,
+   "trips": 12554.0,
+   "avg": 7.6811313470713065,
+   "bestPct": 0.0,
+   "bestLinks": [
+    9
+   ],
+   "worstPct": 1246.4367591298853,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 6.290719056778471e-10
+  },
+  {
+   "seed": 140,
+   "connected": true,
+   "links": 54,
+   "trips": 13954.0,
+   "avg": 7.281833697228302,
+   "bestPct": 0.0,
+   "bestLinks": [
+    15
+   ],
+   "worstPct": 61.740584227626805,
+   "helpful": 0,
+   "tested": 81,
+   "maxSaving": 9.378720022823472e-10
+  },
+  {
+   "seed": 141,
+   "connected": true,
+   "links": 46,
+   "trips": 12212.0,
+   "avg": 11.695158857715647,
+   "bestPct": -0.23659183919150228,
+   "bestLinks": [
+    3,
+    4
+   ],
+   "worstPct": 215.84927520460243,
+   "helpful": 3,
+   "tested": 69,
+   "maxSaving": 6.441780442401068e-10
+  },
+  {
+   "seed": 142,
+   "connected": true,
+   "links": 54,
+   "trips": 14526.0,
+   "avg": 7.395575446065435,
+   "bestPct": 0.05544819371563481,
+   "bestLinks": [
+    38
+   ],
+   "worstPct": 35.81601582650637,
+   "helpful": 0,
+   "tested": 81,
+   "maxSaving": 9.641301090823617e-10
+  },
+  {
+   "seed": 143,
+   "connected": true,
+   "links": 42,
+   "trips": 11050.0,
+   "avg": 7.56341347753433,
+   "bestPct": -2.220446049250313e-14,
+   "bestLinks": [
+    27
+   ],
+   "worstPct": 762.6178231619942,
+   "helpful": 0,
+   "tested": 63,
+   "maxSaving": 4.2798831145773875e-10
+  },
+  {
+   "seed": 144,
+   "connected": true,
+   "links": 42,
+   "trips": 11716.0,
+   "avg": 8.855912467689787,
+   "bestPct": 0.08862659901482939,
+   "bestLinks": [
+    13
+   ],
+   "worstPct": 958.9452100727268,
+   "helpful": 0,
+   "tested": 63,
+   "maxSaving": 2.6505375672059017e-10
+  },
+  {
+   "seed": 145,
+   "connected": true,
+   "links": 46,
+   "trips": 12350.0,
+   "avg": 10.040364296315815,
+   "bestPct": 0.0,
+   "bestLinks": [
+    35
+   ],
+   "worstPct": 103.11461011896385,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 2.45361064798999e-10
+  },
+  {
+   "seed": 146,
+   "connected": true,
+   "links": 52,
+   "trips": 14866.0,
+   "avg": 8.254282941259303,
+   "bestPct": 2.220446049250313e-14,
+   "bestLinks": [
+    9
+   ],
+   "worstPct": 154.2741272953176,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 2.991988878875418e-10
+  },
+  {
+   "seed": 147,
+   "connected": true,
+   "links": 46,
+   "trips": 8778.0,
+   "avg": 11.26640773311106,
+   "bestPct": -0.004287358463916924,
+   "bestLinks": [
+    37,
+    38
+   ],
+   "worstPct": 216.69372869331406,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 2.949711586097692e-10
+  },
+  {
+   "seed": 148,
+   "connected": true,
+   "links": 50,
+   "trips": 13908.0,
+   "avg": 12.09081829367629,
+   "bestPct": 0.0,
+   "bestLinks": [
+    13
+   ],
+   "worstPct": 23.246932301880662,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 6.116636086517246e-10
+  },
+  {
+   "seed": 149,
+   "connected": true,
+   "links": 60,
+   "trips": 17344.0,
+   "avg": 13.924795210287872,
+   "bestPct": 0.0,
+   "bestLinks": [
+    5
+   ],
+   "worstPct": 827.1526266227156,
+   "helpful": 0,
+   "tested": 90,
+   "maxSaving": 6.842384436822613e-10
+  },
+  {
+   "seed": 150,
+   "connected": true,
+   "links": 48,
+   "trips": 10290.0,
+   "avg": 8.191681679204699,
+   "bestPct": 0.2845447657213285,
+   "bestLinks": [
+    21
+   ],
+   "worstPct": 29.93616322578403,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 7.198863727353455e-10
+  },
+  {
+   "seed": 151,
+   "connected": true,
+   "links": 50,
+   "trips": 11360.0,
+   "avg": 8.319375253284068,
+   "bestPct": 0.0,
+   "bestLinks": [
+    33
+   ],
+   "worstPct": 366.9405481732617,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 6.328804147415212e-10
+  },
+  {
+   "seed": 152,
+   "connected": true,
+   "links": 40,
+   "trips": 9232.0,
+   "avg": 14.35510749349391,
+   "bestPct": 0.0,
+   "bestLinks": [
+    7
+   ],
+   "worstPct": 63.213010570239156,
+   "helpful": 0,
+   "tested": 60,
+   "maxSaving": 8.36992697372807e-10
+  },
+  {
+   "seed": 153,
+   "connected": true,
+   "links": 48,
+   "trips": 10010.0,
+   "avg": 8.57038179112691,
+   "bestPct": 0.18141740971320264,
+   "bestLinks": [
+    41
+   ],
+   "worstPct": 46.72562112069383,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 3.7399416896732873e-10
+  },
+  {
+   "seed": 154,
+   "connected": true,
+   "links": 54,
+   "trips": 15718.0,
+   "avg": 6.877463955553378,
+   "bestPct": 0.0,
+   "bestLinks": [
+    43
+   ],
+   "worstPct": 54.48180328214993,
+   "helpful": 0,
+   "tested": 81,
+   "maxSaving": 2.6977708955655544e-10
+  },
+  {
+   "seed": 155,
+   "connected": true,
+   "links": 46,
+   "trips": 9978.0,
+   "avg": 7.077947540387427,
+   "bestPct": 0.30964618308679803,
+   "bestLinks": [
+    25
+   ],
+   "worstPct": 58.51075236836483,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 9.260148203793506e-11
+  },
+  {
+   "seed": 156,
+   "connected": true,
+   "links": 48,
+   "trips": 13834.0,
+   "avg": 6.330587315288358,
+   "bestPct": 0.3112360618390264,
+   "bestLinks": [
+    33
+   ],
+   "worstPct": 85.34142450626968,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 4.6008707954570127e-10
+  },
+  {
+   "seed": 157,
+   "connected": true,
+   "links": 46,
+   "trips": 10024.0,
+   "avg": 8.198808588992824,
+   "bestPct": 0.47469519937610727,
+   "bestLinks": [
+    26
+   ],
+   "worstPct": 67.94437217172063,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 6.978968514204098e-10
+  },
+  {
+   "seed": 158,
+   "connected": true,
+   "links": 50,
+   "trips": 13254.0,
+   "avg": 6.868756754593384,
+   "bestPct": 0.03575951933878496,
+   "bestLinks": [
+    25
+   ],
+   "worstPct": 361.33809016660206,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 7.334008955695026e-10
+  },
+  {
+   "seed": 159,
+   "connected": true,
+   "links": 48,
+   "trips": 13136.0,
+   "avg": 6.896573307820137,
+   "bestPct": 0.0,
+   "bestLinks": [
+    17
+   ],
+   "worstPct": 87.61351922439972,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 1.4986767382652033e-10
+  },
+  {
+   "seed": 160,
+   "connected": true,
+   "links": 50,
+   "trips": 12096.0,
+   "avg": 6.628057624409851,
+   "bestPct": 0.3332837888292417,
+   "bestLinks": [
+    23
+   ],
+   "worstPct": 133.803004678543,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 4.93571405968396e-10
+  },
+  {
+   "seed": 161,
+   "connected": true,
+   "links": 48,
+   "trips": 12706.0,
+   "avg": 7.175497927563549,
+   "bestPct": 0.20528302053548497,
+   "bestLinks": [
+    31
+   ],
+   "worstPct": 210.31547962479343,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 3.8914294009373407e-10
+  },
+  {
+   "seed": 162,
+   "connected": true,
+   "links": 46,
+   "trips": 13746.0,
+   "avg": 6.3163662993468535,
+   "bestPct": 0.0,
+   "bestLinks": [
+    9
+   ],
+   "worstPct": 152.61146011769426,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 2.347206873309915e-10
+  },
+  {
+   "seed": 163,
+   "connected": true,
+   "links": 52,
+   "trips": 14284.0,
+   "avg": 7.860414929103333,
+   "bestPct": 0.0,
+   "bestLinks": [
+    45
+   ],
+   "worstPct": 40.146105839668486,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 2.6065016811571695e-10
+  },
+  {
+   "seed": 164,
+   "connected": true,
+   "links": 54,
+   "trips": 12530.0,
+   "avg": 7.805134326153985,
+   "bestPct": 2.220446049250313e-14,
+   "bestLinks": [
+    11
+   ],
+   "worstPct": 588.8032170964374,
+   "helpful": 0,
+   "tested": 81,
+   "maxSaving": 2.0746604434407345e-10
+  },
+  {
+   "seed": 165,
+   "connected": true,
+   "links": 48,
+   "trips": 14362.0,
+   "avg": 6.193866017271969,
+   "bestPct": 0.015275630018396491,
+   "bestLinks": [
+    45
+   ],
+   "worstPct": 116.94986506407847,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 7.118856615306868e-10
+  },
+  {
+   "seed": 166,
+   "connected": true,
+   "links": 46,
+   "trips": 12040.0,
+   "avg": 7.351336877075686,
+   "bestPct": 0.6193987741794915,
+   "bestLinks": [
+    23
+   ],
+   "worstPct": 90.24911487141179,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 6.545342046138103e-10
+  },
+  {
+   "seed": 167,
+   "connected": true,
+   "links": 52,
+   "trips": 13728.0,
+   "avg": 7.452302842926247,
+   "bestPct": -0.10433370071646353,
+   "bestLinks": [
+    47
+   ],
+   "worstPct": 161.89497033080707,
+   "helpful": 4,
+   "tested": 78,
+   "maxSaving": 2.6571278510800767e-10
+  },
+  {
+   "seed": 168,
+   "connected": true,
+   "links": 48,
+   "trips": 11470.0,
+   "avg": 7.540697042737798,
+   "bestPct": 0.21459167135275958,
+   "bestLinks": [
+    25
+   ],
+   "worstPct": 746.9995516444997,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 2.488818040546903e-10
+  },
+  {
+   "seed": 169,
+   "connected": true,
+   "links": 54,
+   "trips": 16680.0,
+   "avg": 6.858573845553713,
+   "bestPct": 0.0,
+   "bestLinks": [
+    15
+   ],
+   "worstPct": 35.98644829115021,
+   "helpful": 0,
+   "tested": 81,
+   "maxSaving": 5.765414812231029e-10
+  },
+  {
+   "seed": 170,
+   "connected": true,
+   "links": 50,
+   "trips": 13820.0,
+   "avg": 6.510360673496252,
+   "bestPct": 0.13647664633222867,
+   "bestLinks": [
+    29
+   ],
+   "worstPct": 48.09426707135134,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 4.0244074739348434e-10
+  },
+  {
+   "seed": 171,
+   "connected": true,
+   "links": 52,
+   "trips": 13470.0,
+   "avg": 9.414510675424953,
+   "bestPct": 0.07306416909496072,
+   "bestLinks": [
+    33
+   ],
+   "worstPct": 765.062774592851,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 7.341114383052627e-10
+  },
+  {
+   "seed": 172,
+   "connected": true,
+   "links": 46,
+   "trips": 11680.0,
+   "avg": 8.770591585906166,
+   "bestPct": 0.0,
+   "bestLinks": [
+    13
+   ],
+   "worstPct": 98.48731825586314,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 1.3009326949031674e-10
+  },
+  {
+   "seed": 173,
+   "connected": true,
+   "links": 54,
+   "trips": 12096.0,
+   "avg": 7.975527121554747,
+   "bestPct": 0.0,
+   "bestLinks": [
+    25
+   ],
+   "worstPct": 27.500041839676204,
+   "helpful": 0,
+   "tested": 81,
+   "maxSaving": 7.793659051458235e-10
+  },
+  {
+   "seed": 174,
+   "connected": true,
+   "links": 56,
+   "trips": 14880.0,
+   "avg": 7.284301138983698,
+   "bestPct": -1.1102230246251565e-14,
+   "bestLinks": [
+    19
+   ],
+   "worstPct": 562.9218170016958,
+   "helpful": 0,
+   "tested": 84,
+   "maxSaving": 8.96667629035619e-10
+  },
+  {
+   "seed": 175,
+   "connected": true,
+   "links": 46,
+   "trips": 12398.0,
+   "avg": 7.820157539280862,
+   "bestPct": 0.3108859303168954,
+   "bestLinks": [
+    3
+   ],
+   "worstPct": 235.150725681324,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 2.8553870379255386e-10
+  },
+  {
+   "seed": 176,
+   "connected": true,
+   "links": 52,
+   "trips": 16668.0,
+   "avg": 7.466198744699562,
+   "bestPct": 0.06357919924075972,
+   "bestLinks": [
+    35
+   ],
+   "worstPct": 252.61871205604228,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 7.07821357082139e-10
+  },
+  {
+   "seed": 177,
+   "connected": true,
+   "links": 52,
+   "trips": 12616.0,
+   "avg": 8.54484502779027,
+   "bestPct": 2.0832224834066437e-10,
+   "bestLinks": [
+    25
+   ],
+   "worstPct": 238.72204482741722,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 5.756302101644906e-10
+  },
+  {
+   "seed": 178,
+   "connected": true,
+   "links": 48,
+   "trips": 11328.0,
+   "avg": 7.3259909533035605,
+   "bestPct": 0.296232297193888,
+   "bestLinks": [
+    33
+   ],
+   "worstPct": 48.916222944786014,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 2.6381030693301e-10
+  },
+  {
+   "seed": 179,
+   "connected": false
+  },
+  {
+   "seed": 180,
+   "connected": true,
+   "links": 54,
+   "trips": 12694.0,
+   "avg": 8.34121687202907,
+   "bestPct": 0.0,
+   "bestLinks": [
+    9
+   ],
+   "worstPct": 131.94196745752672,
+   "helpful": 0,
+   "tested": 81,
+   "maxSaving": 3.4662406278584967e-10
+  },
+  {
+   "seed": 181,
+   "connected": true,
+   "links": 50,
+   "trips": 11132.0,
+   "avg": 7.530356285361965,
+   "bestPct": 0.0,
+   "bestLinks": [
+    27
+   ],
+   "worstPct": 30.66892910663592,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 2.7703173088866606e-10
+  },
+  {
+   "seed": 182,
+   "connected": true,
+   "links": 44,
+   "trips": 9794.0,
+   "avg": 8.732279309368511,
+   "bestPct": 0.0,
+   "bestLinks": [
+    5
+   ],
+   "worstPct": 267.42064875521635,
+   "helpful": 0,
+   "tested": 66,
+   "maxSaving": 2.226698825325002e-10
+  },
+  {
+   "seed": 183,
+   "connected": true,
+   "links": 52,
+   "trips": 15712.0,
+   "avg": 6.372036410459172,
+   "bestPct": 0.08040659150958529,
+   "bestLinks": [
+    11
+   ],
+   "worstPct": 226.91451156329362,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 2.793321129956894e-10
+  },
+  {
+   "seed": 184,
+   "connected": true,
+   "links": 50,
+   "trips": 12876.0,
+   "avg": 7.899903568089723,
+   "bestPct": 0.24984248295174538,
+   "bestLinks": [
+    10
+   ],
+   "worstPct": 58.580458456058906,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 2.353850447889272e-10
+  },
+  {
+   "seed": 185,
+   "connected": true,
+   "links": 46,
+   "trips": 11120.0,
+   "avg": 8.19580649443538,
+   "bestPct": 0.17324811217269698,
+   "bestLinks": [
+    35
+   ],
+   "worstPct": 67.29464617548085,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 2.8901681048409955e-10
+  },
+  {
+   "seed": 186,
+   "connected": true,
+   "links": 56,
+   "trips": 16010.0,
+   "avg": 6.596001599981156,
+   "bestPct": 0.0,
+   "bestLinks": [
+    27
+   ],
+   "worstPct": 2365.2806760551202,
+   "helpful": 0,
+   "tested": 84,
+   "maxSaving": 2.3920954106415593e-10
+  },
+  {
+   "seed": 187,
+   "connected": true,
+   "links": 50,
+   "trips": 13336.0,
+   "avg": 7.218894052109902,
+   "bestPct": -1.1102230246251565e-14,
+   "bestLinks": [
+    15
+   ],
+   "worstPct": 94.41977286172512,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 2.474358495874185e-10
+  },
+  {
+   "seed": 188,
+   "connected": true,
+   "links": 50,
+   "trips": 11606.0,
+   "avg": 7.717850645177255,
+   "bestPct": 0.0,
+   "bestLinks": [
+    9
+   ],
+   "worstPct": 39.31891393695612,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 3.006590532095288e-10
+  },
+  {
+   "seed": 189,
+   "connected": true,
+   "links": 50,
+   "trips": 11388.0,
+   "avg": 7.884791057739352,
+   "bestPct": 0.0070367669849025205,
+   "bestLinks": [
+    33
+   ],
+   "worstPct": 179.44543481256662,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 6.106031236186027e-10
+  },
+  {
+   "seed": 190,
+   "connected": true,
+   "links": 46,
+   "trips": 14846.0,
+   "avg": 7.025613333276593,
+   "bestPct": 0.2360931097596275,
+   "bestLinks": [
+    45
+   ],
+   "worstPct": 202.00371686822967,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 3.802433923283388e-10
+  },
+  {
+   "seed": 191,
+   "connected": true,
+   "links": 44,
+   "trips": 11062.0,
+   "avg": 7.119189763318124,
+   "bestPct": 0.06584083171110588,
+   "bestLinks": [
+    18
+   ],
+   "worstPct": 182.55839038477006,
+   "helpful": 0,
+   "tested": 66,
+   "maxSaving": 6.941682784145087e-10
+  },
+  {
+   "seed": 192,
+   "connected": true,
+   "links": 48,
+   "trips": 9474.0,
+   "avg": 7.6379355655064805,
+   "bestPct": 0.3588759448649004,
+   "bestLinks": [
+    32
+   ],
+   "worstPct": 75.64678714610031,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 7.320899442220252e-10
+  },
+  {
+   "seed": 193,
+   "connected": true,
+   "links": 46,
+   "trips": 12954.0,
+   "avg": 6.33063077705117,
+   "bestPct": 0.7489085687367947,
+   "bestLinks": [
+    11
+   ],
+   "worstPct": 59.28078279027385,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 2.1866242150281323e-10
+  },
+  {
+   "seed": 194,
+   "connected": true,
+   "links": 52,
+   "trips": 14652.0,
+   "avg": 6.588412325286629,
+   "bestPct": 0.0,
+   "bestLinks": [
+    41
+   ],
+   "worstPct": 85.30266422941848,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 9.021938751629932e-10
+  },
+  {
+   "seed": 195,
+   "connected": true,
+   "links": 46,
+   "trips": 11166.0,
+   "avg": 8.435590136544326,
+   "bestPct": 0.1564700889562065,
+   "bestLinks": [
+    13
+   ],
+   "worstPct": 299.72821639803476,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 2.6409452402731404e-10
+  },
+  {
+   "seed": 196,
+   "connected": true,
+   "links": 46,
+   "trips": 12826.0,
+   "avg": 9.709738276577276,
+   "bestPct": 0.0,
+   "bestLinks": [
+    3
+   ],
+   "worstPct": 228.8375107447737,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 7.039453464585677e-10
+  },
+  {
+   "seed": 197,
+   "connected": true,
+   "links": 50,
+   "trips": 13770.0,
+   "avg": 6.943180574958801,
+   "bestPct": 0.09494195564163643,
+   "bestLinks": [
+    43
+   ],
+   "worstPct": 112.94836559105849,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 3.3368507956765825e-10
+  },
+  {
+   "seed": 198,
+   "connected": true,
+   "links": 50,
+   "trips": 10676.0,
+   "avg": 10.394230327537544,
+   "bestPct": 0.08477175235497292,
+   "bestLinks": [
+    15
+   ],
+   "worstPct": 665.0982346318295,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 2.3081270228431094e-10
+  },
+  {
+   "seed": 199,
+   "connected": true,
+   "links": 46,
+   "trips": 11114.0,
+   "avg": 7.316933417537952,
+   "bestPct": 0.12322798938155799,
+   "bestLinks": [
+    21
+   ],
+   "worstPct": 492.9544550432805,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 4.72681449537049e-10
+  },
+  {
+   "seed": 200,
+   "connected": true,
+   "links": 48,
+   "trips": 12266.0,
+   "avg": 7.77293588179374,
+   "bestPct": -3.3306690738754696e-14,
+   "bestLinks": [
+    9
+   ],
+   "worstPct": 973.8720241461696,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 2.35477415344576e-10
+  },
+  {
+   "seed": 201,
+   "connected": true,
+   "links": 48,
+   "trips": 11826.0,
+   "avg": 7.973537106331562,
+   "bestPct": 0.0771372276034965,
+   "bestLinks": [
+    47
+   ],
+   "worstPct": 83.44842763274957,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 1.616733413811744e-10
+  },
+  {
+   "seed": 202,
+   "connected": true,
+   "links": 52,
+   "trips": 16162.0,
+   "avg": 6.908213896959282,
+   "bestPct": 0.0,
+   "bestLinks": [
+    17
+   ],
+   "worstPct": 83.76959201391534,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 2.908855378791486e-10
+  },
+  {
+   "seed": 203,
+   "connected": false
+  },
+  {
+   "seed": 204,
+   "connected": true,
+   "links": 48,
+   "trips": 13416.0,
+   "avg": 6.427335170782845,
+   "bestPct": 0.05820565929703925,
+   "bestLinks": [
+    47
+   ],
+   "worstPct": 235.76794517625274,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 2.8682123343060084e-10
+  },
+  {
+   "seed": 205,
+   "connected": false
+  },
+  {
+   "seed": 206,
+   "connected": true,
+   "links": 52,
+   "trips": 15396.0,
+   "avg": 5.910477605517814,
+   "bestPct": 0.2962539028527278,
+   "bestLinks": [
+    14
+   ],
+   "worstPct": 55.90112788041344,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 3.453966002098241e-10
+  },
+  {
+   "seed": 207,
+   "connected": true,
+   "links": 52,
+   "trips": 10426.0,
+   "avg": 8.31217327390137,
+   "bestPct": 0.0,
+   "bestLinks": [
+    39
+   ],
+   "worstPct": 62.163747206809994,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 5.484324105964333e-10
+  },
+  {
+   "seed": 208,
+   "connected": false
+  },
+  {
+   "seed": 209,
+   "connected": true,
+   "links": 56,
+   "trips": 13970.0,
+   "avg": 8.303955893209885,
+   "bestPct": 0.0,
+   "bestLinks": [
+    23
+   ],
+   "worstPct": 574.0208740551915,
+   "helpful": 0,
+   "tested": 84,
+   "maxSaving": 7.437606086568849e-10
+  },
+  {
+   "seed": 210,
+   "connected": true,
+   "links": 48,
+   "trips": 12850.0,
+   "avg": 7.371021505771067,
+   "bestPct": 0.0,
+   "bestLinks": [
+    9
+   ],
+   "worstPct": 263.5940739315701,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 3.36111583010279e-10
+  },
+  {
+   "seed": 211,
+   "connected": true,
+   "links": 52,
+   "trips": 12256.0,
+   "avg": 8.07650215292317,
+   "bestPct": 0.0,
+   "bestLinks": [
+    13
+   ],
+   "worstPct": 28.11417447986939,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 5.929301494234096e-10
+  },
+  {
+   "seed": 212,
+   "connected": true,
+   "links": 42,
+   "trips": 9222.0,
+   "avg": 8.572339697129198,
+   "bestPct": 0.4107301100816807,
+   "bestLinks": [
+    16
+   ],
+   "worstPct": 129.82537189649895,
+   "helpful": 0,
+   "tested": 63,
+   "maxSaving": 2.810160992794408e-10
+  },
+  {
+   "seed": 213,
+   "connected": true,
+   "links": 46,
+   "trips": 14766.0,
+   "avg": 7.485576001170159,
+   "bestPct": 0.0,
+   "bestLinks": [
+    13
+   ],
+   "worstPct": 395.36538747582995,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 3.502620415929414e-10
+  },
+  {
+   "seed": 214,
+   "connected": true,
+   "links": 46,
+   "trips": 11556.0,
+   "avg": 6.850935775862448,
+   "bestPct": 0.03317463777536833,
+   "bestLinks": [
+    11
+   ],
+   "worstPct": 1264.880123267467,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 8.117400085438931e-10
+  },
+  {
+   "seed": 215,
+   "connected": true,
+   "links": 52,
+   "trips": 15948.0,
+   "avg": 5.643496829961487,
+   "bestPct": 0.0,
+   "bestLinks": [
+    25
+   ],
+   "worstPct": 21.989089087515488,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 3.631939193837752e-10
+  },
+  {
+   "seed": 216,
+   "connected": true,
+   "links": 40,
+   "trips": 9538.0,
+   "avg": 7.312403796109777,
+   "bestPct": 0.6843532478244763,
+   "bestLinks": [
+    23
+   ],
+   "worstPct": 99.56913888832828,
+   "helpful": 0,
+   "tested": 60,
+   "maxSaving": 7.206981678109514e-10
+  },
+  {
+   "seed": 217,
+   "connected": true,
+   "links": 46,
+   "trips": 12272.0,
+   "avg": 8.237729599199694,
+   "bestPct": 0.0,
+   "bestLinks": [
+    5
+   ],
+   "worstPct": 539.0588985097374,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 2.737507998062938e-10
+  },
+  {
+   "seed": 218,
+   "connected": true,
+   "links": 48,
+   "trips": 11966.0,
+   "avg": 7.030126776481737,
+   "bestPct": 0.0,
+   "bestLinks": [
+    11
+   ],
+   "worstPct": 63.98876025110554,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 1.0518874660192523e-10
+  },
+  {
+   "seed": 219,
+   "connected": true,
+   "links": 48,
+   "trips": 11332.0,
+   "avg": 9.138092215147955,
+   "bestPct": -0.8228384986107229,
+   "bestLinks": [
+    19,
+    20
+   ],
+   "worstPct": 347.95429086673647,
+   "helpful": 3,
+   "tested": 72,
+   "maxSaving": 4.1950443119276315e-10
+  },
+  {
+   "seed": 220,
+   "connected": true,
+   "links": 48,
+   "trips": 14186.0,
+   "avg": 6.208872898380266,
+   "bestPct": 0.05447574313397485,
+   "bestLinks": [
+    31
+   ],
+   "worstPct": 796.1478439948128,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 4.2016168322334124e-10
+  },
+  {
+   "seed": 221,
+   "connected": true,
+   "links": 50,
+   "trips": 10816.0,
+   "avg": 7.785527375262719,
+   "bestPct": 0.21951883220669988,
+   "bestLinks": [
+    5
+   ],
+   "worstPct": 73.52175306374053,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 5.869438268746308e-10
+  },
+  {
+   "seed": 222,
+   "connected": true,
+   "links": 48,
+   "trips": 11224.0,
+   "avg": 8.299848847216557,
+   "bestPct": 0.038550850082685884,
+   "bestLinks": [
+    29
+   ],
+   "worstPct": 226.57924998875555,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 2.603250948141067e-10
+  },
+  {
+   "seed": 223,
+   "connected": true,
+   "links": 46,
+   "trips": 11836.0,
+   "avg": 7.831168789261069,
+   "bestPct": -0.7036786355505753,
+   "bestLinks": [
+    9,
+    10
+   ],
+   "worstPct": 129.2851207248088,
+   "helpful": 3,
+   "tested": 69,
+   "maxSaving": 8.663114670071081e-10
+  },
+  {
+   "seed": 224,
+   "connected": true,
+   "links": 48,
+   "trips": 11826.0,
+   "avg": 8.53340077100976,
+   "bestPct": 0.10893005044336768,
+   "bestLinks": [
+    9
+   ],
+   "worstPct": 75.56278010540302,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 9.781579990431055e-10
+  },
+  {
+   "seed": 225,
+   "connected": true,
+   "links": 50,
+   "trips": 13476.0,
+   "avg": 8.914140036775576,
+   "bestPct": 0.040076471730032814,
+   "bestLinks": [
+    25
+   ],
+   "worstPct": 316.11060958650114,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 2.9815794277965324e-10
+  },
+  {
+   "seed": 226,
+   "connected": true,
+   "links": 44,
+   "trips": 10340.0,
+   "avg": 8.280180847900507,
+   "bestPct": -2.220446049250313e-14,
+   "bestLinks": [
+    31
+   ],
+   "worstPct": 81.64038639178214,
+   "helpful": 0,
+   "tested": 66,
+   "maxSaving": 5.726761287405679e-10
+  },
+  {
+   "seed": 227,
+   "connected": false
+  },
+  {
+   "seed": 228,
+   "connected": true,
+   "links": 46,
+   "trips": 10142.0,
+   "avg": 7.238466259252875,
+   "bestPct": 0.8583050043819984,
+   "bestLinks": [
+    23
+   ],
+   "worstPct": 38.06791564786782,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 2.844515734068409e-10
+  },
+  {
+   "seed": 229,
+   "connected": true,
+   "links": 48,
+   "trips": 13528.0,
+   "avg": 7.523105867470194,
+   "bestPct": 0.0,
+   "bestLinks": [
+    13
+   ],
+   "worstPct": 824.1211896016858,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 9.419238722330192e-10
+  },
+  {
+   "seed": 230,
+   "connected": true,
+   "links": 46,
+   "trips": 8832.0,
+   "avg": 15.684099698852052,
+   "bestPct": 0.0,
+   "bestLinks": [
+    11
+   ],
+   "worstPct": 26.896405888816943,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 1.7115553418989293e-10
+  },
+  {
+   "seed": 231,
+   "connected": true,
+   "links": 50,
+   "trips": 14474.0,
+   "avg": 6.15613536589104,
+   "bestPct": 0.08657943061896045,
+   "bestLinks": [
+    46
+   ],
+   "worstPct": 60.71821249936822,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 2.901572315749945e-10
+  },
+  {
+   "seed": 232,
+   "connected": true,
+   "links": 52,
+   "trips": 14342.0,
+   "avg": 6.676614942422564,
+   "bestPct": 0.10242220088845233,
+   "bestLinks": [
+    8
+   ],
+   "worstPct": 46.3458632723553,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 5.207532183248986e-10
+  },
+  {
+   "seed": 233,
+   "connected": true,
+   "links": 50,
+   "trips": 14930.0,
+   "avg": 6.704002301119779,
+   "bestPct": 0.0,
+   "bestLinks": [
+    13
+   ],
+   "worstPct": 372.4400844275146,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 6.206057889812655e-10
+  },
+  {
+   "seed": 234,
+   "connected": true,
+   "links": 54,
+   "trips": 19926.0,
+   "avg": 5.992140109986358,
+   "bestPct": 0.099281706661003,
+   "bestLinks": [
+    8
+   ],
+   "worstPct": 1653.2174613410018,
+   "helpful": 0,
+   "tested": 81,
+   "maxSaving": 9.661249578130082e-10
+  },
+  {
+   "seed": 235,
+   "connected": true,
+   "links": 44,
+   "trips": 14386.0,
+   "avg": 7.600007531526583,
+   "bestPct": 0.1644938460692691,
+   "bestLinks": [
+    43
+   ],
+   "worstPct": 9446.028974567167,
+   "helpful": 0,
+   "tested": 66,
+   "maxSaving": 2.752997829702508e-10
+  },
+  {
+   "seed": 236,
+   "connected": true,
+   "links": 50,
+   "trips": 15018.0,
+   "avg": 7.231184561300726,
+   "bestPct": 0.0,
+   "bestLinks": [
+    23
+   ],
+   "worstPct": 4481.421879322194,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 6.125979723492492e-10
+  },
+  {
+   "seed": 237,
+   "connected": true,
+   "links": 52,
+   "trips": 18250.0,
+   "avg": 5.6415949332337645,
+   "bestPct": 0.24014706878274783,
+   "bestLinks": [
+    11
+   ],
+   "worstPct": 99.2042926376623,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 7.061800033625332e-10
+  },
+  {
+   "seed": 238,
+   "connected": true,
+   "links": 56,
+   "trips": 13600.0,
+   "avg": 8.327773782151992,
+   "bestPct": 0.0,
+   "bestLinks": [
+    3
+   ],
+   "worstPct": 83.39450342345785,
+   "helpful": 0,
+   "tested": 84,
+   "maxSaving": 6.590390455585293e-10
+  },
+  {
+   "seed": 239,
+   "connected": true,
+   "links": 44,
+   "trips": 10486.0,
+   "avg": 8.915352020026928,
+   "bestPct": -0.3086722789496288,
+   "bestLinks": [
+    33,
+    34
+   ],
+   "worstPct": 577.5162967156281,
+   "helpful": 3,
+   "tested": 66,
+   "maxSaving": 2.531734821786813e-10
+  },
+  {
+   "seed": 240,
+   "connected": true,
+   "links": 50,
+   "trips": 12204.0,
+   "avg": 10.66598508493732,
+   "bestPct": 0.0,
+   "bestLinks": [
+    17
+   ],
+   "worstPct": 66.13518903752973,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 8.794689421165458e-10
+  },
+  {
+   "seed": 241,
+   "connected": true,
+   "links": 42,
+   "trips": 7340.0,
+   "avg": 10.552051781407043,
+   "bestPct": 0.0880625702936566,
+   "bestLinks": [
+    29
+   ],
+   "worstPct": 43.933814208781726,
+   "helpful": 0,
+   "tested": 63,
+   "maxSaving": 2.560334166901157e-10
+  },
+  {
+   "seed": 242,
+   "connected": true,
+   "links": 56,
+   "trips": 19940.0,
+   "avg": 5.583329971851209,
+   "bestPct": 5.846434447676074e-11,
+   "bestLinks": [
+    13
+   ],
+   "worstPct": 53.895339074710336,
+   "helpful": 0,
+   "tested": 84,
+   "maxSaving": 2.4997248715408205e-10
+  },
+  {
+   "seed": 243,
+   "connected": true,
+   "links": 48,
+   "trips": 14308.0,
+   "avg": 6.658701416267,
+   "bestPct": 0.4845541900343697,
+   "bestLinks": [
+    15
+   ],
+   "worstPct": 185.09174407533985,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 4.594724600792688e-10
+  },
+  {
+   "seed": 244,
+   "connected": true,
+   "links": 50,
+   "trips": 11288.0,
+   "avg": 8.165825190153743,
+   "bestPct": 0.0,
+   "bestLinks": [
+    29
+   ],
+   "worstPct": 108.30361703414707,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 4.730580371870019e-10
+  },
+  {
+   "seed": 245,
+   "connected": true,
+   "links": 50,
+   "trips": 10134.0,
+   "avg": 8.160513319874838,
+   "bestPct": 0.05984606677473803,
+   "bestLinks": [
+    5
+   ],
+   "worstPct": 242.93660723140707,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 2.5086066557378217e-10
+  },
+  {
+   "seed": 246,
+   "connected": true,
+   "links": 50,
+   "trips": 12328.0,
+   "avg": 7.950702693392284,
+   "bestPct": 0.4140214795437469,
+   "bestLinks": [
+    4
+   ],
+   "worstPct": 40.6669909060668,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 2.9103830456733704e-10
+  },
+  {
+   "seed": 247,
+   "connected": true,
+   "links": 44,
+   "trips": 8678.0,
+   "avg": 9.492805325629066,
+   "bestPct": 0.0,
+   "bestLinks": [
+    31
+   ],
+   "worstPct": 179.37559377908573,
+   "helpful": 0,
+   "tested": 66,
+   "maxSaving": 1.9757706581913226e-10
+  },
+  {
+   "seed": 248,
+   "connected": true,
+   "links": 48,
+   "trips": 15034.0,
+   "avg": 6.927265143226144,
+   "bestPct": 0.0,
+   "bestLinks": [
+    31
+   ],
+   "worstPct": 46.764139627597736,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 6.299440968859926e-10
+  },
+  {
+   "seed": 249,
+   "connected": true,
+   "links": 54,
+   "trips": 15392.0,
+   "avg": 7.34959271351061,
+   "bestPct": 0.06647269121744515,
+   "bestLinks": [
+    39
+   ],
+   "worstPct": 115.91837526806961,
+   "helpful": 0,
+   "tested": 81,
+   "maxSaving": 4.899263217339467e-10
+  },
+  {
+   "seed": 250,
+   "connected": true,
+   "links": 46,
+   "trips": 10890.0,
+   "avg": 9.099604695058266,
+   "bestPct": 0.6379326263651564,
+   "bestLinks": [
+    13
+   ],
+   "worstPct": 134.6882710903683,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 4.1813663642642496e-10
+  },
+  {
+   "seed": 251,
+   "connected": true,
+   "links": 46,
+   "trips": 10628.0,
+   "avg": 9.165605972472058,
+   "bestPct": 0.11746832807062457,
+   "bestLinks": [
+    24
+   ],
+   "worstPct": 58.446520269522175,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 2.078088812140777e-10
+  },
+  {
+   "seed": 252,
+   "connected": true,
+   "links": 52,
+   "trips": 14232.0,
+   "avg": 7.54604288135576,
+   "bestPct": 0.1098724683830099,
+   "bestLinks": [
+    9
+   ],
+   "worstPct": 38.31352143356559,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 7.618439212819794e-10
+  },
+  {
+   "seed": 253,
+   "connected": true,
+   "links": 50,
+   "trips": 13578.0,
+   "avg": 7.196826733922037,
+   "bestPct": 0.06757440013593907,
+   "bestLinks": [
+    2
+   ],
+   "worstPct": 78.88032258161164,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 4.212914461731998e-10
+  },
+  {
+   "seed": 254,
+   "connected": true,
+   "links": 54,
+   "trips": 19598.0,
+   "avg": 5.461481259808581,
+   "bestPct": 0.0,
+   "bestLinks": [
+    27
+   ],
+   "worstPct": 90.70134335740781,
+   "helpful": 0,
+   "tested": 81,
+   "maxSaving": 4.361027095001191e-10
+  },
+  {
+   "seed": 255,
+   "connected": true,
+   "links": 48,
+   "trips": 10530.0,
+   "avg": 7.768746752211303,
+   "bestPct": 0.06542900969890297,
+   "bestLinks": [
+    12
+   ],
+   "worstPct": 86.38930559061207,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 8.747491619942593e-10
+  },
+  {
+   "seed": 256,
+   "connected": true,
+   "links": 52,
+   "trips": 14030.0,
+   "avg": 6.92723702781801,
+   "bestPct": 0.27218796926873345,
+   "bestLinks": [
+    42
+   ],
+   "worstPct": 55.05940208178255,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 6.612133063299552e-10
+  },
+  {
+   "seed": 257,
+   "connected": true,
+   "links": 54,
+   "trips": 22322.0,
+   "avg": 5.170885938652516,
+   "bestPct": 0.0,
+   "bestLinks": [
+    9
+   ],
+   "worstPct": 152.52212566157093,
+   "helpful": 0,
+   "tested": 81,
+   "maxSaving": 6.00001826001062e-10
+  },
+  {
+   "seed": 258,
+   "connected": true,
+   "links": 40,
+   "trips": 12372.0,
+   "avg": 15.210859887635726,
+   "bestPct": 0.0665440435602127,
+   "bestLinks": [
+    17
+   ],
+   "worstPct": 118.5925306747953,
+   "helpful": 0,
+   "tested": 60,
+   "maxSaving": 5.090523558237692e-10
+  },
+  {
+   "seed": 259,
+   "connected": true,
+   "links": 44,
+   "trips": 10950.0,
+   "avg": 7.442171955808785,
+   "bestPct": 0.05652156784485829,
+   "bestLinks": [
+    37
+   ],
+   "worstPct": 247.20277523742902,
+   "helpful": 0,
+   "tested": 66,
+   "maxSaving": 7.240483768100603e-10
+  },
+  {
+   "seed": 260,
+   "connected": true,
+   "links": 48,
+   "trips": 13344.0,
+   "avg": 6.6852956161480535,
+   "bestPct": 0.09989642833871937,
+   "bestLinks": [
+    40
+   ],
+   "worstPct": 81.41785160373642,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 2.4307844626036967e-10
+  },
+  {
+   "seed": 261,
+   "connected": true,
+   "links": 50,
+   "trips": 13384.0,
+   "avg": 8.016542481592564,
+   "bestPct": 2.220446049250313e-14,
+   "bestLinks": [
+    33
+   ],
+   "worstPct": 1177.1724659783993,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 2.8107649541198043e-10
+  },
+  {
+   "seed": 262,
+   "connected": false
+  },
+  {
+   "seed": 263,
+   "connected": true,
+   "links": 42,
+   "trips": 7602.0,
+   "avg": 20.405208321794262,
+   "bestPct": 0.0,
+   "bestLinks": [
+    9
+   ],
+   "worstPct": 32.057904292926544,
+   "helpful": 0,
+   "tested": 63,
+   "maxSaving": 7.733262918918626e-10
+  },
+  {
+   "seed": 264,
+   "connected": true,
+   "links": 46,
+   "trips": 10930.0,
+   "avg": 9.106352915314035,
+   "bestPct": 0.0,
+   "bestLinks": [
+    25
+   ],
+   "worstPct": 455.2912183127945,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 6.977671773711336e-10
+  },
+  {
+   "seed": 265,
+   "connected": true,
+   "links": 46,
+   "trips": 10928.0,
+   "avg": 7.195282590481571,
+   "bestPct": 0.9890398143356682,
+   "bestLinks": [
+    4
+   ],
+   "worstPct": 34.55396205984185,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 2.971027868170495e-10
+  },
+  {
+   "seed": 266,
+   "connected": true,
+   "links": 42,
+   "trips": 8156.0,
+   "avg": 8.994125366215147,
+   "bestPct": 0.0,
+   "bestLinks": [
+    11
+   ],
+   "worstPct": 178.51307587081547,
+   "helpful": 0,
+   "tested": 63,
+   "maxSaving": 6.869527169328649e-11
+  },
+  {
+   "seed": 267,
+   "connected": true,
+   "links": 56,
+   "trips": 17034.0,
+   "avg": 6.1451749843482535,
+   "bestPct": 2.220446049250313e-14,
+   "bestLinks": [
+    3
+   ],
+   "worstPct": 686.8343610709471,
+   "helpful": 0,
+   "tested": 84,
+   "maxSaving": 8.021636688226863e-10
+  },
+  {
+   "seed": 268,
+   "connected": true,
+   "links": 54,
+   "trips": 16990.0,
+   "avg": 6.45092541034769,
+   "bestPct": -0.5817611676997902,
+   "bestLinks": [
+    33,
+    34
+   ],
+   "worstPct": 178.80358268787094,
+   "helpful": 3,
+   "tested": 81,
+   "maxSaving": 7.288427639196016e-10
+  },
+  {
+   "seed": 269,
+   "connected": true,
+   "links": 44,
+   "trips": 10854.0,
+   "avg": 8.111952464443542,
+   "bestPct": 0.0511547309274496,
+   "bestLinks": [
+    25
+   ],
+   "worstPct": 281.3289138502763,
+   "helpful": 0,
+   "tested": 66,
+   "maxSaving": 1.5565859712296515e-10
+  },
+  {
+   "seed": 270,
+   "connected": true,
+   "links": 52,
+   "trips": 14104.0,
+   "avg": 8.269761543694027,
+   "bestPct": 0.14315547214167612,
+   "bestLinks": [
+    40
+   ],
+   "worstPct": 72.41980230345672,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 2.5998403430094186e-10
+  },
+  {
+   "seed": 271,
+   "connected": true,
+   "links": 44,
+   "trips": 10222.0,
+   "avg": 9.303516895534646,
+   "bestPct": 0.22965132556380663,
+   "bestLinks": [
+    18
+   ],
+   "worstPct": 61.20503774530963,
+   "helpful": 0,
+   "tested": 66,
+   "maxSaving": 4.504538964056337e-10
+  },
+  {
+   "seed": 272,
+   "connected": true,
+   "links": 46,
+   "trips": 12698.0,
+   "avg": 7.0427448319026995,
+   "bestPct": 0.0,
+   "bestLinks": [
+    9
+   ],
+   "worstPct": 102.01041170977017,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 8.097931214479104e-10
+  },
+  {
+   "seed": 273,
+   "connected": true,
+   "links": 52,
+   "trips": 12672.0,
+   "avg": 6.650247726547239,
+   "bestPct": 0.8104187295919996,
+   "bestLinks": [
+    11
+   ],
+   "worstPct": 34.02947536758012,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 4.3372239133532275e-10
+  },
+  {
+   "seed": 274,
+   "connected": true,
+   "links": 46,
+   "trips": 11082.0,
+   "avg": 7.374052264792709,
+   "bestPct": 0.0,
+   "bestLinks": [
+    25
+   ],
+   "worstPct": 73.49715955471613,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 5.2344439893659e-10
+  },
+  {
+   "seed": 275,
+   "connected": true,
+   "links": 46,
+   "trips": 10418.0,
+   "avg": 7.507310915967216,
+   "bestPct": 0.18125949191953872,
+   "bestLinks": [
+    41
+   ],
+   "worstPct": 120.4329752249238,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 3.617675048417368e-10
+  },
+  {
+   "seed": 276,
+   "connected": true,
+   "links": 46,
+   "trips": 10958.0,
+   "avg": 7.336916632377961,
+   "bestPct": 0.259164413511237,
+   "bestLinks": [
+    27
+   ],
+   "worstPct": 225.5483538918107,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 1.2079581779289583e-10
+  },
+  {
+   "seed": 277,
+   "connected": true,
+   "links": 50,
+   "trips": 11332.0,
+   "avg": 9.08286911763648,
+   "bestPct": 0.09728244570732514,
+   "bestLinks": [
+    42
+   ],
+   "worstPct": 175.94793917884223,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 6.671285746051581e-10
+  },
+  {
+   "seed": 278,
+   "connected": true,
+   "links": 50,
+   "trips": 9922.0,
+   "avg": 8.550784712876297,
+   "bestPct": 2.5273116932567063e-10,
+   "bestLinks": [
+    43
+   ],
+   "worstPct": 79.4378311211872,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 3.1965896596375387e-10
+  },
+  {
+   "seed": 279,
+   "connected": true,
+   "links": 48,
+   "trips": 12168.0,
+   "avg": 7.750894179204404,
+   "bestPct": 0.0,
+   "bestLinks": [
+    23
+   ],
+   "worstPct": 209.05338944332655,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 2.594617853901582e-10
+  },
+  {
+   "seed": 280,
+   "connected": true,
+   "links": 46,
+   "trips": 10872.0,
+   "avg": 8.283912827058122,
+   "bestPct": 0.41567407522657973,
+   "bestLinks": [
+    31
+   ],
+   "worstPct": 104.87096023537998,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 3.473559218036826e-10
+  },
+  {
+   "seed": 281,
+   "connected": true,
+   "links": 54,
+   "trips": 16206.0,
+   "avg": 6.389099186329334,
+   "bestPct": 2.220446049250313e-14,
+   "bestLinks": [
+    25
+   ],
+   "worstPct": 68.69499864570857,
+   "helpful": 0,
+   "tested": 81,
+   "maxSaving": 2.369340279528842e-10
+  },
+  {
+   "seed": 282,
+   "connected": true,
+   "links": 52,
+   "trips": 17644.0,
+   "avg": 6.446557888252824,
+   "bestPct": 0.07592970513758956,
+   "bestLinks": [
+    23
+   ],
+   "worstPct": 160.90493284346778,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 8.122746919525525e-10
+  },
+  {
+   "seed": 283,
+   "connected": true,
+   "links": 48,
+   "trips": 15224.0,
+   "avg": 12.969435547878982,
+   "bestPct": 2.220446049250313e-14,
+   "bestLinks": [
+    5
+   ],
+   "worstPct": 1477.0529867396037,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 9.575416015650262e-10
+  },
+  {
+   "seed": 284,
+   "connected": true,
+   "links": 52,
+   "trips": 15720.0,
+   "avg": 6.513684317893668,
+   "bestPct": 0.0,
+   "bestLinks": [
+    31
+   ],
+   "worstPct": 106.49930333197952,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 5.592006857568776e-10
+  },
+  {
+   "seed": 285,
+   "connected": true,
+   "links": 52,
+   "trips": 12586.0,
+   "avg": 7.146877709905315,
+   "bestPct": 0.0,
+   "bestLinks": [
+    5
+   ],
+   "worstPct": 63.298951039655485,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 2.864304349259328e-10
+  },
+  {
+   "seed": 286,
+   "connected": true,
+   "links": 50,
+   "trips": 11386.0,
+   "avg": 7.664173734905071,
+   "bestPct": -0.09494953879757295,
+   "bestLinks": [
+    41,
+    42
+   ],
+   "worstPct": 65.1342704259526,
+   "helpful": 3,
+   "tested": 75,
+   "maxSaving": 2.891979988817184e-10
+  },
+  {
+   "seed": 287,
+   "connected": true,
+   "links": 42,
+   "trips": 9000.0,
+   "avg": 8.693630416443423,
+   "bestPct": 1.914190392333559,
+   "bestLinks": [
+    5
+   ],
+   "worstPct": 76.50093685227264,
+   "helpful": 0,
+   "tested": 63,
+   "maxSaving": 3.297238038157957e-10
+  },
+  {
+   "seed": 288,
+   "connected": false
+  },
+  {
+   "seed": 289,
+   "connected": true,
+   "links": 46,
+   "trips": 9062.0,
+   "avg": 8.772375668464202,
+   "bestPct": 0.804257698530253,
+   "bestLinks": [
+    37
+   ],
+   "worstPct": 603.2636823860959,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 2.9749713803539635e-10
+  },
+  {
+   "seed": 290,
+   "connected": true,
+   "links": 44,
+   "trips": 8342.0,
+   "avg": 9.385035112289518,
+   "bestPct": 0.19885922951972113,
+   "bestLinks": [
+    9
+   ],
+   "worstPct": 358.0010353295772,
+   "helpful": 0,
+   "tested": 66,
+   "maxSaving": 9.926619526368086e-10
+  },
+  {
+   "seed": 291,
+   "connected": true,
+   "links": 50,
+   "trips": 13692.0,
+   "avg": 8.33303759784608,
+   "bestPct": 0.0,
+   "bestLinks": [
+    39
+   ],
+   "worstPct": 273.8334862615175,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 3.575308937797672e-10
+  },
+  {
+   "seed": 292,
+   "connected": true,
+   "links": 50,
+   "trips": 17156.0,
+   "avg": 6.770468350269605,
+   "bestPct": 2.220446049250313e-14,
+   "bestLinks": [
+    37
+   ],
+   "worstPct": 123.45918669244394,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 2.2443558123086405e-10
+  },
+  {
+   "seed": 293,
+   "connected": true,
+   "links": 46,
+   "trips": 12254.0,
+   "avg": 53.214371986500694,
+   "bestPct": 0.0008591364195176254,
+   "bestLinks": [
+    37
+   ],
+   "worstPct": 99.44050432802989,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 2.496491902093112e-10
+  },
+  {
+   "seed": 294,
+   "connected": true,
+   "links": 52,
+   "trips": 17302.0,
+   "avg": 6.449032327024308,
+   "bestPct": -2.220446049250313e-14,
+   "bestLinks": [
+    35
+   ],
+   "worstPct": 45.842588187765074,
+   "helpful": 0,
+   "tested": 78,
+   "maxSaving": 3.9822545261358755e-10
+  },
+  {
+   "seed": 295,
+   "connected": true,
+   "links": 46,
+   "trips": 14222.0,
+   "avg": 9.914708340804426,
+   "bestPct": 0.0,
+   "bestLinks": [
+    5
+   ],
+   "worstPct": 1313.6012551113408,
+   "helpful": 0,
+   "tested": 69,
+   "maxSaving": 3.0676261530970805e-10
+  },
+  {
+   "seed": 296,
+   "connected": true,
+   "links": 40,
+   "trips": 8538.0,
+   "avg": 9.66174770495371,
+   "bestPct": 0.1514738087371459,
+   "bestLinks": [
+    30
+   ],
+   "worstPct": 574.0218558437211,
+   "helpful": 0,
+   "tested": 60,
+   "maxSaving": 4.938272013532696e-11
+  },
+  {
+   "seed": 297,
+   "connected": true,
+   "links": 48,
+   "trips": 16148.0,
+   "avg": 7.797802996726501,
+   "bestPct": 0.0619667989528061,
+   "bestLinks": [
+    7
+   ],
+   "worstPct": 2977.0170776480463,
+   "helpful": 0,
+   "tested": 72,
+   "maxSaving": 4.062705727392313e-10
+  },
+  {
+   "seed": 298,
+   "connected": true,
+   "links": 50,
+   "trips": 16274.0,
+   "avg": 6.166790373946361,
+   "bestPct": 0.0,
+   "bestLinks": [
+    31
+   ],
+   "worstPct": 408.4159283735204,
+   "helpful": 0,
+   "tested": 75,
+   "maxSaving": 2.2083668227423914e-10
+  },
+  {
+   "seed": 299,
+   "connected": true,
+   "links": 56,
+   "trips": 15004.0,
+   "avg": 7.336143850745714,
+   "bestPct": 0.0,
+   "bestLinks": [
+    5
+   ],
+   "worstPct": 62.434268439740094,
+   "helpful": 0,
+   "tested": 84,
+   "maxSaving": 4.3710457475754083e-10
+  }
+ ]
+}

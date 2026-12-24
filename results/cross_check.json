@@ -1,0 +1,33 @@
+{
+ "levels": [
+  0.5,
+  1,
+  1.5
+ ],
+ "networks": {
+  "braess": {
+   "cases": 18,
+   "largestAvgRelativeDifference": 2.220446049250313e-16,
+   "largestPctPointDifference": 3.3333333604446125e-7,
+   "largestFlowDifferenceTrips": 0,
+   "largestOptimumRelativeDifference": 4.440892098500626e-16,
+   "largestSaving": 0
+  },
+  "town": {
+   "cases": 246,
+   "largestAvgRelativeDifference": 1.4217516053349755e-12,
+   "largestPctPointDifference": 4.977472549683171e-7,
+   "largestFlowDifferenceTrips": 6.792106432840228e-9,
+   "largestOptimumRelativeDifference": 2.220446049250313e-16,
+   "largestSaving": 9.839347114848351e-9
+  },
+  "siouxfalls": {
+   "cases": 345,
+   "largestAvgRelativeDifference": 5.673461700439475e-11,
+   "largestPctPointDifference": 5.041911705916391e-7,
+   "largestFlowDifferenceTrips": 0.000009472751116845757,
+   "largestOptimumRelativeDifference": 4.440892098500626e-16,
+   "largestSaving": 9.896439223666675e-9
+  }
+ }
+}
