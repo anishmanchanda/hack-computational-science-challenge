@@ -28,6 +28,14 @@
    "largestFlowDifferenceTrips": 0.000009472751116845757,
    "largestOptimumRelativeDifference": 4.440892098500626e-16,
    "largestSaving": 9.896439223666675e-9
+  },
+  "nyc": {
+   "cases": 255,
+   "largestAvgRelativeDifference": 2.3049895325755188e-11,
+   "largestPctPointDifference": 4.973004141817228e-7,
+   "largestFlowDifferenceTrips": 0.000011281604997748218,
+   "largestOptimumRelativeDifference": 4.440892098500626e-16,
+   "largestSaving": 8.436215725993179e-9
   }
  }
 }

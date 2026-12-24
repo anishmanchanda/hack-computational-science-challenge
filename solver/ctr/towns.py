@@ -1,6 +1,6 @@
 """Generated towns: made-up networks for asking how common helpful closures are.
 
-The rules were fixed before any result was seen and every seed is reported.
+The original sample and the follow-up sensitivity study report all attempted seeds.
 A town is a 4 x 4 grid with jittered positions. Each two-way road is a main road
 (faster, larger capacity) with probability 0.35, otherwise a street. One in ten
 grid roads is missing, and each block has a diagonal shortcut with probability 0.3.
@@ -8,7 +8,7 @@ Times use the standard BPR curve. Trips follow a gravity rule with random town
 sizes, scaled so that free-flow vehicle time is a fixed share of road capacity.
 
 One other variant was tried and dropped: sending every trip to a single centre
-under the same load rule gave trips averaging 47 times their free-flow time.
+under the same load rule produced unusually high congestion.
 """
 import numpy as np
 
@@ -16,19 +16,32 @@ SIDE = 4
 LOAD = 0.55  # share of capacity-weighted road time filled at free flow
 
 
-def town(seed):
+def town(seed, side=SIDE, load=LOAD, power=4, layout="sparse"):
     r = np.random.default_rng(seed)
-    n = SIDE * SIDE
-    xy = np.array([[i % SIDE, i // SIDE] for i in range(n)], float) + r.uniform(-0.22, 0.22, (n, 2))
+    n = side * side
+    xy = np.array([[i % side, i // side] for i in range(n)], float) + r.uniform(-0.22, 0.22, (n, 2))
     pairs = []
-    for i in range(n):
-        x, y = i % SIDE, i // SIDE
-        if x + 1 < SIDE and r.random() > 0.1:
+    if layout == "rings":
+        # Centre plus (side-1) rings of (side+1) junctions, also side² nodes.
+        xy[0] *= 0.25
+        spokes = side + 1
+        for i in range(1, n):
+            ring, spoke = divmod(i - 1, spokes)
+            angle = 2 * np.pi * spoke / spokes
+            xy[i] = (ring + 1) * np.array([np.cos(angle), np.sin(angle)]) + r.uniform(-0.1, 0.1, 2)
+            pairs.extend([(i, i - spokes if ring else 0), (i, i - spoke + (spoke + 1) % spokes)])
+    elif layout == "grid":
+        pairs = [(i, i+1) for i in range(n) if i % side < side - 1] + [(i, i+side) for i in range(n-side)]
+    elif layout != "sparse":
+        raise ValueError(layout)
+    for i in range(n) if layout == "sparse" else ():
+        x, y = i % side, i // side
+        if x + 1 < side and r.random() > 0.1:
             pairs.append((i, i + 1))
-        if y + 1 < SIDE and r.random() > 0.1:
-            pairs.append((i, i + SIDE))
-        if x + 1 < SIDE and y + 1 < SIDE and r.random() < 0.3:
-            pairs.append((i, i + SIDE + 1) if r.random() < 0.5 else (i + 1, i + SIDE))
+        if y + 1 < side and r.random() > 0.1:
+            pairs.append((i, i + side))
+        if x + 1 < side and y + 1 < side and r.random() < 0.3:
+            pairs.append((i, i + side + 1) if r.random() < 0.5 else (i + 1, i + side))
     links = []
     for a, b in pairs:
         length = float(np.hypot(*(xy[a] - xy[b])))
@@ -36,7 +49,7 @@ def town(seed):
         fft = round(length * (2.0 if main else 4.0), 2)  # minutes
         cap = float(round((1800 if main else 600) * r.uniform(0.8, 1.2)))
         for s, t in ((a, b), (b, a)):
-            links.append({"id": len(links) + 1, "from": s + 1, "to": t + 1, "fft": fft, "capacity": cap, "B": 0.15, "power": 4})
+            links.append({"id": len(links) + 1, "from": s + 1, "to": t + 1, "fft": fft, "capacity": cap, "B": 0.15, "power": power})
     # free-flow distances for the gravity rule
     D = np.full((n, n), np.inf)
     np.fill_diagonal(D, 0)
@@ -49,7 +62,7 @@ def town(seed):
     size = r.lognormal(0, 0.8, n)
     W = np.outer(size, size) / np.maximum(D, 1) * (1 - np.eye(n))
     supply = sum(l["fft"] * l["capacity"] for l in links)
-    W *= LOAD * supply / (W * D).sum()
+    W *= load * supply / (W * D).sum()
     demand = [[i + 1, j + 1, float(round(W[i, j]))] for i in range(n) for j in range(n) if round(W[i, j]) > 0]
     return {
         "id": "town", "name": f"Generated town (seed {seed})", "timeUnit": "min",

@@ -5,7 +5,7 @@ import { change, options, settle } from './study.ts'
 
 const PUBLISHED = 42.3133528710744
 const sci = (x: number) => (x === 0 ? '0' : x.toExponential(1))
-const IDS: NetId[] = ['braess', 'town', 'siouxfalls']
+const IDS: NetId[] = ['braess', 'town', 'siouxfalls', 'nyc']
 
 export function Checks() {
   const sf = results.siouxfalls, z = sf.base.objective / 1e5
@@ -51,7 +51,7 @@ export function Checks() {
       <p className="note">In units of 100,000. This is the Beckmann objective, whose minimum is the equilibrium. The published value comes from the TransportationNetworks collection; see Limits and sources for how it was entered.</p>
 
       <h2>No driver can do better</h2>
-      <p>A checker that shares no code with the solver walks every route, confirms that every trip arrives, and finds the quickest route again by another method. This is the most any driver could save, over every saved closure:</p>
+      <p>A checker that shares no code with the solver walks every route, checks that every reachable trip arrives, and finds the quickest route again by another method. This is the most any driver could save, across the saved closures for each network, excluding trips with no route left.</p>
       <table>
         <thead><tr><th>Network</th><th>Average trip</th><th>Largest saving left</th></tr></thead>
         <tbody>{IDS.map(id => <tr key={id}><td>{networks[id].name}</td><td>{fmt(results[id].base.avg, 2)} {networks[id].timeUnit}</td><td>{sci(largest(id))} {networks[id].timeUnit}</td></tr>)}</tbody>

@@ -3,29 +3,27 @@
 # Suites run side by side; each one's output is printed when it ends.
 set -uo pipefail
 cd "$(dirname "$0")"
+source scripts/runtime.sh
 ./scripts/setup.sh || exit 1
-export OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 PLAYWRIGHT_BROWSERS_PATH="$PWD/.cache/browsers" npm_config_cache="$PWD/.cache/npm"
-LOGS="$PWD/.cache/test-logs-$$"
-mkdir -p "$LOGS" || exit 1
+LOGS=".cache/test-logs-$$"
+mkdir "$LOGS" || exit 1
 trap 'rm -rf "$LOGS"' EXIT
 names=(); pids=()
 start() { local n="$1"; shift; names+=("$n"); ("$@") >"$LOGS/$n" 2>&1 & pids+=($!); }
 browser() {
-  cd web && node_modules/.bin/vite build --logLevel warn || return 1
-  # Use an installed Chrome if there is one, else fetch Playwright's own browser into this folder.
+  cd web && node node_modules/vite/bin/vite.js build --configLoader native --logLevel warn || return 1
+  # Use an installed Chrome if there is one, else try an already-installed local Playwright browser.
   # Exit code 77 means no browser can start on this machine (locked-down sandboxes): reported as SKIPPED.
   if ! node scripts/can-launch.ts; then
-    curl -s -m 10 -o /dev/null https://cdn.playwright.dev || { echo "No browser starts here and Playwright's cannot be downloaded."; return 77; }
-    node_modules/.bin/playwright install chromium-headless-shell || return 1
     BUNDLED=1 node scripts/can-launch.ts || return 77
     export BUNDLED=1
   fi
-  node_modules/.bin/playwright test
+  node node_modules/@playwright/test/cli.js test
 }
-start python .venv/bin/python -m pytest -q tests
-start readme .venv/bin/python scripts/readme_figures.py --check
-start types web/node_modules/.bin/tsc --noEmit -p web
-start typescript bash -c 'cd web && node_modules/.bin/vitest run --dir tests'
+start python project_python -m pytest -q tests
+start readme project_python scripts/readme_figures.py --check
+start types web/node_modules/@typescript/typescript-*/lib/tsc --noEmit -p web
+start typescript bash -c 'cd web && node node_modules/vitest/vitest.mjs run --configLoader native --dir tests'
 start browser browser
 fail=0; skipped=0
 for i in "${!pids[@]}"; do

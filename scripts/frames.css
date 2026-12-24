@@ -1,0 +1,36 @@
+/* Fixed 1440px print viewport for the offline recording. */
+@page { size: 1440px 900px; margin: 0; }
+body { width: 1440px; font-family: "Overpass", sans-serif; background: #e6e9e1; }
+@font-face { font-family: "Overpass"; src: url('../web/node_modules/@fontsource-variable/overpass/files/overpass-latin-wght-normal.woff2'); font-weight: 100 900; }
+header { padding: 10px 116px; }
+main, .planner { width: 1208px; max-width: none; margin: auto; padding: 0; }
+main { padding-top: 16px; }
+.lead { flex-wrap: nowrap; }
+h1 { font-size: 29px; }
+.explore { grid-template-columns: 822px 370px; }
+.map { height: 465px; flex: none; }
+.mapcard { display: block; }
+.outcome { gap: 12px; }
+.mapfoot, .demand, .pair, footer { display:none; }
+.place text { font-weight: bold; }
+.filters { flex-wrap: nowrap; }
+.selection { display: block; padding: 6px 9px; background:white; border:1px solid #566059; border-radius:6px; font-weight: 400; }
+.recommend { flex:none; width: 432px; }
+.workresult { flex-wrap: nowrap; }
+.windows { grid-template-columns: repeat(3,1fr); }
+.hours { height: 190px; }
+.hours i { flex: none; }
+.prose { max-width: 960px; padding: 24px; }
+#root { height: 810px; overflow: hidden; }
+.caption { position:fixed; bottom:0; left:0; width:100%; padding:26px 0; color:white; background:#142520; text-align:center; font-size:25px; font-weight:650; }
+nav, .tabs, .profile .actions { display: block; }
+nav a, button { display: inline-block; height:auto; width:auto; appearance: none; }
+.lead h1 { width: 580px; }
+.tabs { width: auto; padding: 4px; }
+.tabs button { padding: .6rem .8rem .4rem; }
+.profile .actions button { margin-right: .5rem; }
+.recommend strong { font-size: 48px; line-height: 1.2; }
+.options { padding: 16px; }
+.planner .profile { padding: 16px; }
+.windows { margin: .6rem 0; grid-template-columns: repeat(4,1fr); }
+.planner .note { margin-bottom: 5px; }

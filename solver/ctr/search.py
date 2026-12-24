@@ -79,8 +79,8 @@ def _closure_job(args):
     return row(net, closed, rep, base)
 
 
-def _town_job(seed):
-    d = towns.town(seed)
+def _town_job(seed, **params):
+    d = towns.town(seed, **params)
     if d is None:
         return {"seed": seed, "connected": False}
     net = model.from_dict(d)
@@ -89,10 +89,10 @@ def _town_job(seed):
     rows = [row(net, c, solve_checked(net, c, sol)[1], base) for c in one + two]
     ok = [r for r in rows if r["pct"] is not None]
     best = min(ok, key=lambda r: r["pct"])
-    worst_road = max((r for r in rows[len(one):] if r["pct"] is not None), key=lambda r: r["pct"])
+    worst_road = max((r for r in rows[len(one):] if r["pct"] is not None), key=lambda r: r["pct"], default=None)
     return {
         "seed": seed, "connected": True, "links": net.m, "trips": float(net.q.sum()), "avg": base["avg_time"],
-        "bestPct": best["pct"], "bestLinks": best["links"], "worstPct": worst_road["pct"],
+        "bestPct": best["pct"], "bestLinks": best["links"], "worstPct": worst_road["pct"] if worst_road else None,
         "helpful": sum(r["pct"] < HELPS for r in ok), "tested": len(rows),
         "maxSaving": max([base["max_saving"]] + [r["maxSaving"] for r in rows]),
     }
@@ -123,6 +123,9 @@ def analyse(pool, name, pairs=True):
             "maxSaving": max([b2["max_saving"]] + [r["maxSaving"] for r in block]),
             "pctByOption": [None if r["pct"] is None else round(r["pct"], 6) for r in block],
         })
+        if name == "nyc":
+            # Preserve distributional impacts for each hourly work-zone scenario.
+            sweep[-1]["impact"] = [[r[k] for k in ("faster", "same", "slower", "cutOffTrips")] for r in block]
     out["sweep"] = sweep
     if pairs:
         out["pairs"] = {}

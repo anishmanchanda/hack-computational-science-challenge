@@ -7,7 +7,7 @@ export npm_config_cache="$PWD/.cache/npm" PIP_CACHE_DIR="$PWD/.cache/pip" PIP_DI
 command -v node >/dev/null || { echo "Node.js 22.18 or newer is needed: https://nodejs.org" >&2; exit 1; }
 node -e 'const [a,b]=process.versions.node.split(".").map(Number);if(a<22||(a===22&&b<18)){console.error("Node.js 22.18 or newer is needed, found "+process.versions.node);process.exit(1)}'
 if ! cmp -s web/package-lock.json web/node_modules/.installed-lock; then
-  (cd web && npm ci --no-audit --no-fund)
+  (cd web && NODE_OPTIONS='' npm ci --no-audit --no-fund)
   cp web/package-lock.json web/node_modules/.installed-lock
 fi
 [ "${1:-}" = web ] && exit 0
@@ -17,8 +17,14 @@ if ! cmp -s requirements.txt .venv/.installed-requirements; then
     if command -v "$p" >/dev/null && "$p" -c 'import sys; sys.exit(sys.version_info < (3, 12))'; then PY="$p"; break; fi
   done
   [ -n "$PY" ] || { echo "Python 3.12 or newer is needed" >&2; exit 1; }
-  rm -rf .venv
-  "$PY" -m venv .venv
-  .venv/bin/python -m pip install -q -r requirements.txt
+  "$PY" -m venv --without-pip .venv
+  if .venv/bin/python -V >/dev/null 2>&1; then
+    .venv/bin/python -m ensurepip --upgrade >/dev/null
+    .venv/bin/python -m pip install -q -r requirements.txt
+  else
+    # A macOS sandbox can allow files here while blocking venv symlink resolution.
+    version=$("$PY" -c 'import sys; print("%d.%d" % sys.version_info[:2])')
+    "$PY" -m pip install -q --no-warn-conflicts --target ".venv/lib/python$version/site-packages" --upgrade -r requirements.txt
+  fi
   cp requirements.txt .venv/.installed-requirements
 fi

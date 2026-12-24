@@ -1,6 +1,7 @@
 /** Road network. Each link has travel time a + b * v^p; the BPR curve is a special case. */
 export interface RawLink {
   id: number; from: number; to: number; power: number
+  street?: string
   a?: number; b?: number
   fft?: number; capacity?: number; B?: number
 }

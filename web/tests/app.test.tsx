@@ -107,3 +107,27 @@ it('your own network: loads files and explains bad ones', async () => {
   await screen.findByText('Loaded: mini')
   expect(text('avg')).toBe('11.50 units')
 })
+
+it('NYC links a scheduled hour to the actual named closure and demand', async () => {
+  const c = open('planner')
+  const selects = screen.getAllByRole('combobox')
+  fireEvent.change(selects[0], {target:{ value:'52' }})
+  fireEvent.change(selects[1], {target:{ value:'Weekend' }})
+  fireEvent.change(selects[2], {target:{ value:'Evening' }})
+  fireEvent.change(selects[3], {target:{ value:'8' }})
+  expect(text('window')).toBe('16:00–24:00')
+  expect(c.querySelector('.recommend')!.textContent).toContain('West 91st Street')
+  fireEvent.click(c.querySelector('.profile button')!)
+  await waitFor(() => expect(c.querySelector('.closedlist')?.textContent).toContain('West 91st Street 35 → 21'))
+  expect(c.querySelector('.sign')?.textContent).toContain('0.90× traffic')
+  expect(text('proof')).toContain('Yes.')
+})
+
+it('NYC findings link to the verified worst connected segment', async () => {
+  open('findings')
+  expect(screen.getByText(/Which simulated layouts/)).toBeTruthy()
+  tab('West 91st Street 35 → 21')
+  await waitFor(() => expect(text('slower')).toBe('3,108'))
+  expect(text('faster')).toBe('624')
+  expect(text('verdict')).toContain('22.8% slower')
+})

@@ -7,7 +7,7 @@ const root = new URL('../../', import.meta.url)
 const read = (p: string) => JSON.parse(readFileSync(new URL(p, root), 'utf8'))
 const LEVELS = [0.5, 1, 1.5]
 const networks: Record<string, unknown> = {}
-for (const name of ['braess', 'town', 'siouxfalls']) {
+for (const name of ['braess', 'town', 'siouxfalls', 'nyc']) {
   const raw = read(`data/${name}.json`), py = read(`results/${name}.json`)
   let cases = 0, pct = 0, avg = 0, flow = 0, saving = 0, opt = 0
   for (const level of LEVELS) {

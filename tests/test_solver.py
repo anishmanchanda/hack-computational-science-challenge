@@ -43,7 +43,7 @@ def test_cut_off_trips_are_reported():
 
 
 def test_optimum_is_never_worse_than_equilibrium():
-    for name in ("braess", "town", "siouxfalls"):
+    for name in ("braess", "town", "siouxfalls", "nyc"):
         net = model.load(name)
         assert search.optimum_avg(net) <= run(net)[1]["avg_time"] + 1e-9
 
@@ -54,7 +54,7 @@ def test_generated_town_is_reproducible():
     assert json.loads(json.dumps(towns.town(seed))) == saved
 
 
-@pytest.mark.parametrize("name", ["braess", "town", "siouxfalls"])
+@pytest.mark.parametrize("name", ["braess", "town", "siouxfalls", "nyc"])
 def test_saved_single_closures_recompute(name):
     """Every saved single closure at normal demand is solved again from a cold start."""
     saved = json.loads((ROOT / f"results/{name}.json").read_text())
@@ -70,7 +70,7 @@ def test_saved_single_closures_recompute(name):
 
 
 def test_every_saved_result_passed_its_check():
-    for name in ("braess", "town", "siouxfalls"):
+    for name in ("braess", "town", "siouxfalls", "nyc"):
         r = json.loads((ROOT / f"results/{name}.json").read_text())
         rows = r["oneWay"] + r["twoWay"] + r["sweep"] + list(r["pairs"].values()) + [r["base"]]
         assert max(x["maxSaving"] for x in rows) < search.CERTIFIED

@@ -2,8 +2,10 @@
 # Recomputes every saved result, the solver comparison and the README figures.
 set -euo pipefail
 cd "$(dirname "$0")"
+source scripts/runtime.sh
 ./scripts/setup.sh
-export OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 PYTHONPATH=solver
-.venv/bin/python -m ctr.search
+export PYTHONPATH=solver
+project_python -m ctr.search
+project_python -m ctr.experiments
 node web/scripts/compare.ts
-.venv/bin/python scripts/readme_figures.py
+project_python scripts/readme_figures.py

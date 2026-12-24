@@ -91,7 +91,7 @@ test('your own network: loads files and explains bad ones', async ({ page }) => 
   await expect(page.getByTestId('avg')).toHaveText('11.50 units') // 5 * 1.15 twice
 })
 
-for (const path of ['map', 'findings', 'checks', 'limits']) {
+for (const path of ['map', 'planner', 'findings', 'checks', 'limits']) {
   test(`${path} fits a phone`, async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 800 })
     await page.goto(`/#/${path}`)
@@ -99,3 +99,12 @@ for (const path of ['map', 'findings', 'checks', 'limits']) {
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(375)
   })
 }
+
+test('roadworks picks a window and carries demand into the NYC map', async ({ page }) => {
+  await page.goto('/#/planner')
+  await page.getByLabel('Street segment').selectOption('52')
+  await expect(page.getByTestId('window')).toHaveText('10:00–13:00')
+  await page.locator('.profile button').first().click()
+  await expect(page.locator('.closedlist')).toContainText('West 91st Street 35 → 21')
+  await expect(page.locator('.sign')).toContainText('0.80× traffic')
+})

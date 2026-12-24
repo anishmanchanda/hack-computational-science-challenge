@@ -1,4 +1,6 @@
 import type { RawNetwork } from './model.ts'
+import nyc from '../../data/nyc.json'
+import rNYC from '../../results/nyc.json'
 import braess from '../../data/braess.json'
 import sioux from '../../data/siouxfalls.json'
 import town from '../../data/town.json'
@@ -12,16 +14,16 @@ export interface Row {
   links: number[]; cutOffTrips: number; maxSaving: number
   avg: number | null; pct: number | null; faster: number | null; slower: number | null; same: number | null
 }
-export interface Sweep { level: number; avg: number; optimumAvg: number; bestPct: number; bestLinks: number[]; helpful: number; tested: number; maxSaving: number; pctByOption: (number | null)[] }
+export interface Sweep { impact?: (number | null)[][]; level: number; avg: number; optimumAvg: number; bestPct: number; bestLinks: number[]; helpful: number; tested: number; maxSaving: number; pctByOption: (number | null)[] }
 export interface PairSet { tested: number; cutOff: number; helpful: number; best: Row[]; maxSaving: number }
 export interface Result {
   network: string; trips: number
   base: { avg: number; total: number; objective: number; maxSaving: number; relativeGap: number; flows: number[]; optimumAvg: number }
   oneWay: Row[]; twoWay: Row[]; sweep: Sweep[]; pairs: Record<string, PairSet>
 }
-export type NetId = 'braess' | 'siouxfalls' | 'town'
-export const networks = { braess, siouxfalls: sioux, town } as unknown as Record<NetId, RawNetwork>
-export const results = { braess: rBraess, siouxfalls: rSioux, town: rTown } as unknown as Record<NetId, Result>
+export type NetId = 'braess' | 'siouxfalls' | 'town' | 'nyc'
+export const networks = { nyc, braess, siouxfalls: sioux, town } as unknown as Record<NetId, RawNetwork>
+export const results = { nyc: rNYC, braess: rBraess, siouxfalls: rSioux, town: rTown } as unknown as Record<NetId, Result>
 export const towns = rTowns
 export const crossCheck = cross
 
